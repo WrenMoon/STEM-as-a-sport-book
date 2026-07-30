@@ -1,0 +1,62 @@
+This is BibTeX, Version 0.99d (TeX Live 2023/Debian)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: sports.aux
+A level-1 auxiliary file: chapters/foreword.aux
+A level-1 auxiliary file: chapters/chapter1_intro.aux
+A level-1 auxiliary file: chapters/chapter2_sport.aux
+A level-1 auxiliary file: chapters/chapter3_robotics.aux
+A level-1 auxiliary file: chapters/chapter4_human.aux
+A level-1 auxiliary file: chapters/chapter5_training.aux
+A level-1 auxiliary file: chapters/chapter6_skills.aux
+A level-1 auxiliary file: chapters/chapter7_esports.aux
+A level-1 auxiliary file: chapters/chapter8_strategy.aux
+A level-1 auxiliary file: chapters/chapter9_sportsmanship.aux
+A level-1 auxiliary file: chapters/chapter10_wellbeing.aux
+A level-1 auxiliary file: chapters/chapter11_spectator.aux
+A level-1 auxiliary file: chapters/chapter12_technology.aux
+A level-1 auxiliary file: chapters/chapter13_category.aux
+A level-1 auxiliary file: chapters/chapter14_future.aux
+A level-1 auxiliary file: chapters/chapter15_conclusion.aux
+The style file: elsart-harv.bst
+Database file #1: sports.bib
+You've used 6 entries,
+            2824 wiz_defined-function locations,
+            683 strings with 5887 characters,
+and the built_in function-call counts, 1799 in all, are:
+= -- 186
+> -- 60
+< -- 6
++ -- 24
+- -- 18
+* -- 110
+:= -- 362
+add.period$ -- 12
+call.type$ -- 6
+change.case$ -- 36
+chr.to.int$ -- 6
+cite$ -- 6
+duplicate$ -- 84
+empty$ -- 127
+format.name$ -- 24
+if$ -- 343
+int.to.chr$ -- 1
+int.to.str$ -- 1
+missing$ -- 0
+newline$ -- 25
+num.names$ -- 24
+pop$ -- 24
+preamble$ -- 1
+purify$ -- 30
+quote$ -- 0
+skip$ -- 73
+stack$ -- 0
+substring$ -- 66
+swap$ -- 6
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 54
+warning$ -- 0
+while$ -- 18
+width$ -- 0
+write$ -- 66

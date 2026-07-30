@@ -1,0 +1,63 @@
+\documentclass[12pt,openany]{stembook}
+\usepackage{lipsum}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\hypersetup{breaklinks=true} % Enable line breaks in links
+\usepackage{xurl} % Improves URL breaking
+\usepackage{etoolbox} % For fine-tuning URL handling
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{natbib}
+\usepackage{multirow}
+\usepackage[table,xcdraw]{xcolor}
+\usepackage{array}
+\usepackage{makecell}
+\usepackage{csquotes}
+\usepackage{subcaption}
+\usepackage{placeins}
+
+\makeindex
+
+% Geometry for 6" x 9" book
+%\geometry{paperwidth=6in, paperheight=9in, top=0.8in, bottom=0.8in, left=0.8in, right=0.4in}
+
+
+\begin{document}
+
+%\maketitle
+%\tableofcontents
+
+\frontmatter
+
+\chapter*{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+\input{chapters/preface}
+
+\include{chapters/foreword}
+
+\mainmatter
+
+\include{chapters/chapter1_intro}
+\include{chapters/chapter2_sport}
+\include{chapters/chapter3_robotics}
+\include{chapters/chapter4_human}
+\include{chapters/chapter5_training}
+\include{chapters/chapter6_skills}
+\include{chapters/chapter7_esports}
+\include{chapters/chapter8_strategy}
+\include{chapters/chapter9_sportsmanship}
+\include{chapters/chapter10_wellbeing}
+\include{chapters/chapter11_spectator}
+\include{chapters/chapter12_technology}
+\include{chapters/chapter13_category}
+\include{chapters/chapter14_future}
+\include{chapters/chapter15_conclusion}
+
+\bibliographystyle{elsart-harv}  % Use the custom .bst file
+\bibliography{sports}
+\clearpage
+
+
+
+\end{document}
+
