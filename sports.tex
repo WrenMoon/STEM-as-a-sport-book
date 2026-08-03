@@ -12,9 +12,33 @@
 \usepackage[table,xcdraw]{xcolor}
 \usepackage{array}
 \usepackage{makecell}
+\usepackage{fancyhdr}
+\usepackage{emptypage}
+\usepackage{wrapfig}
+\usepackage{floatflt}
+\usepackage{tabularx}
+\usepackage{placeins}
+\usepackage{tikz}
+\usepackage{colortbl}
+\usetikzlibrary{shapes.geometric, arrows}
+\usepackage[most]{tcolorbox}
+\usepackage{multicol}
+\usepackage{makecell}
+\usepackage[font=footnotesize, labelfont=bf, textfont=it]{caption} % Add this in the preamble
+\usepackage{tocloft} % For customizing the Table of Contents
+\usepackage{colortbl}
+\usepackage{eso-pic}
+\usepackage{makeidx}
+\usepackage{fontspec}
+\usepackage{soul}
+\usepackage{titlesec}
+\usepackage[most]{tcolorbox} % in the preamble
+\usepackage{emoji}
 \usepackage{csquotes}
 \usepackage{subcaption}
-\usepackage{placeins}
+\tcbuselibrary{skins}
+\usetikzlibrary{decorations.pathmorphing}
+
 
 \makeindex
 
@@ -24,10 +48,10 @@
 
 \begin{document}
 
-%\maketitle
-%\tableofcontents
+\clearpage
+\tableofcontents
 
-\frontmatter
+
 
 \chapter*{Preface}
 \addcontentsline{toc}{chapter}{Preface}

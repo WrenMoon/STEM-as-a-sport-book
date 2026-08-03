@@ -1,4 +1,4 @@
-\begin{thebibliography}{6}
+\begin{thebibliography}{5}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \expandafter\ifx\csname url\endcsname\relax
   \def\url#1{\texttt{#1}}\fi
@@ -10,11 +10,6 @@
 \bibitem[{{Council of Europe}(2021)}]{EuropeanSportsCharter}
 {Council of Europe}, 2021. European sports charter.
 \space\url{https://rm.coe.int/revised-european-sports-charter/1680a43914}
-\bibitem[{{Global Association of International Sports
-  Federations}(2019)}]{GAISFMembership}
-{Global Association of International Sports Federations}, 2019. Membership
-  framework and governance.
-\space\url{https://www.sportaccord.sport/}
 \bibitem[{{International Olympic Committee}(2025)}]{OlympicCharter2025}
 {International Olympic Committee}, 2025. Olympic charter.
 \space\url{https://library.olympics.com/Default/doc/SYRACUSE/172429/olympic-charter}

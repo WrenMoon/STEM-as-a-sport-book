@@ -19,44 +19,44 @@ A level-1 auxiliary file: chapters/chapter14_future.aux
 A level-1 auxiliary file: chapters/chapter15_conclusion.aux
 The style file: elsart-harv.bst
 Database file #1: sports.bib
-You've used 6 entries,
+You've used 5 entries,
             2824 wiz_defined-function locations,
-            683 strings with 5887 characters,
-and the built_in function-call counts, 1799 in all, are:
-= -- 186
-> -- 60
-< -- 6
-+ -- 24
-- -- 18
-* -- 110
-:= -- 362
-add.period$ -- 12
-call.type$ -- 6
-change.case$ -- 36
-chr.to.int$ -- 6
-cite$ -- 6
-duplicate$ -- 84
-empty$ -- 127
-format.name$ -- 24
-if$ -- 343
+            676 strings with 5727 characters,
+and the built_in function-call counts, 1504 in all, are:
+= -- 155
+> -- 50
+< -- 5
++ -- 20
+- -- 15
+* -- 92
+:= -- 303
+add.period$ -- 10
+call.type$ -- 5
+change.case$ -- 30
+chr.to.int$ -- 5
+cite$ -- 5
+duplicate$ -- 70
+empty$ -- 106
+format.name$ -- 20
+if$ -- 286
 int.to.chr$ -- 1
 int.to.str$ -- 1
 missing$ -- 0
-newline$ -- 25
-num.names$ -- 24
-pop$ -- 24
+newline$ -- 22
+num.names$ -- 20
+pop$ -- 20
 preamble$ -- 1
-purify$ -- 30
+purify$ -- 25
 quote$ -- 0
-skip$ -- 73
+skip$ -- 61
 stack$ -- 0
-substring$ -- 66
-swap$ -- 6
+substring$ -- 55
+swap$ -- 5
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 54
+type$ -- 45
 warning$ -- 0
-while$ -- 18
+while$ -- 15
 width$ -- 0
-write$ -- 66
+write$ -- 56
