@@ -1,4 +1,4 @@
-\begin{thebibliography}{5}
+\begin{thebibliography}{8}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \expandafter\ifx\csname url\endcsname\relax
   \def\url#1{\texttt{#1}}\fi
@@ -8,7 +8,7 @@
 {Cambridge Dictionary}, 2026. Sport.
 \space\url{https://dictionary.cambridge.org/dictionary/english/sport}
 \bibitem[{{Council of Europe}(2021)}]{EuropeanSportsCharter}
-{Council of Europe}, 2021. European sports charter.
+{Council of Europe}, 2021. Revised european sports charter.
 \space\url{https://rm.coe.int/revised-european-sports-charter/1680a43914}
 \bibitem[{{International Olympic Committee}(2025)}]{OlympicCharter2025}
 {International Olympic Committee}, 2025. Olympic charter.
@@ -19,4 +19,13 @@
 \bibitem[{{Oxford English Dictionary}(2026)}]{OxfordSport}
 {Oxford English Dictionary}, 2026. Sport.
 \space\url{https://www.oed.com/dictionary/sport_n1}
+\bibitem[{Parry(2007)}]{Parry2006}
+Parry, J., 2007. Sport and olympism: Universals and multiculturalism. Journal of the Philosophy of Sport 34~(2), 188--204.
+
+\bibitem[{Simon(2014)}]{Simon2014}
+Simon, R.~L., 2014. Fair Play: The Ethics of Sport, 4th Edition. Westview Press, Boulder, CO.
+
+\bibitem[{Suits(2005)}]{Suits2005}
+Suits, B., 2005. The Grasshopper: Games, Life and Utopia, 2nd Edition. Broadview Press.
+
 \end{thebibliography}
