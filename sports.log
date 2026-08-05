@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  4 AUG 2026 17:56
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  5 AUG 2026 17:34
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1493,7 +1493,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [12]
-Overfull \hbox (0.76254pt too wide) in paragraph at lines 49--50
+Overfull \hbox (0.76254pt too wide) in paragraph at lines 127--133
 \TU/TeXGyrePagellaX(0)/m/n/10.95 mod-i-fied, and some-times dis-carded be-fore they are ever built. Through-
  []
 
@@ -1536,6 +1536,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [16]
+Underfull \vbox (badness 2970) has occurred while \output is active []
+
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1544,9 +1547,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [17]
-Underfull \vbox (badness 1521) has occurred while \output is active []
-
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1802,19 +1802,19 @@ Package rerunfilecheck Info: File `sports.out' has not changed.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46508 strings out of 476553
+ 46515 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1666 words of node memory still in use:
    32 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 4 glyph, 91 attribute, 99 glue_spec, 91 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:1,2:727,3:419,4:163,5:589,6:79,7:5462,8:72,9:563,10:14,11:497
+   avail lists: 1:1,2:727,3:419,4:160,5:589,6:79,7:5462,8:72,9:563,10:14,11:497
  66951 multiletter control sequences out of 65536+600000
  102 fonts using 11887671 bytes
  95i,12n,115p,1033b,550s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf>
-Output written on sports.pdf (50 pages, 132365 bytes).
+Output written on sports.pdf (50 pages, 134424 bytes).
 
-PDF statistics: 506 PDF objects out of 1000 (max. 8388607)
- 411 compressed objects within 5 object streams
- 90 named destinations out of 1000 (max. 131072)
+PDF statistics: 517 PDF objects out of 1000 (max. 8388607)
+ 422 compressed objects within 5 object streams
+ 97 named destinations out of 1000 (max. 131072)
  536 words of extra memory for PDF output out of 10000 (max. 100000000)
 
