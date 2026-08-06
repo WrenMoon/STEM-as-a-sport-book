@@ -23,13 +23,16 @@
 \contentsline {section}{\numberline {5.3}Discipline Beyond the Competition}{29}{section.5.3}%
 \contentsline {section}{\numberline {5.4}Continuous Improvement}{30}{section.5.4}%
 \contentsline {section}{\numberline {5.5}Looking Ahead}{32}{section.5.5}%
-\contentsline {chapter}{\numberline {6}Skills Learned in Sports vs Robotics Competitions}{34}{chapter.6}%
-\contentsline {chapter}{\numberline {7}Online Games and Esports as a Comparison}{35}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Strategy, Pressure, and Performance}{36}{chapter.8}%
-\contentsline {chapter}{\numberline {9}Sportsmanship and the Psychology of Competition}{37}{chapter.9}%
-\contentsline {chapter}{\numberline {10}Mental Well-being in Competitive Environments}{38}{chapter.10}%
-\contentsline {chapter}{\numberline {11}Spectator Experience: Is It a Sport to Watch?}{39}{chapter.11}%
-\contentsline {chapter}{\numberline {12}Technology as the Playing Field}{40}{chapter.12}%
-\contentsline {chapter}{\numberline {13}Sport, Esport, or a New Category?}{41}{chapter.13}%
-\contentsline {chapter}{\numberline {14}The Future of Robotics Competitions}{42}{chapter.14}%
-\contentsline {chapter}{\numberline {15}Conclusion}{43}{chapter.15}%
+\contentsline {chapter}{\numberline {6}Shared Skills: Sports and Robotics Competitions}{34}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Teamwork}{35}{section.6.1}%
+\contentsline {section}{\numberline {6.2}More Than Just Teamwork}{36}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Winning, Losing, and Learning}{37}{section.6.3}%
+\contentsline {chapter}{\numberline {7}Online Games and Esports as a Comparison}{39}{chapter.7}%
+\contentsline {chapter}{\numberline {8}Strategy, Pressure, and Performance}{40}{chapter.8}%
+\contentsline {chapter}{\numberline {9}Sportsmanship and the Psychology of Competition}{41}{chapter.9}%
+\contentsline {chapter}{\numberline {10}Mental Well-being in Competitive Environments}{42}{chapter.10}%
+\contentsline {chapter}{\numberline {11}Spectator Experience: Is It a Sport to Watch?}{43}{chapter.11}%
+\contentsline {chapter}{\numberline {12}Technology as the Playing Field}{44}{chapter.12}%
+\contentsline {chapter}{\numberline {13}Sport, Esport, or a New Category?}{45}{chapter.13}%
+\contentsline {chapter}{\numberline {14}The Future of Robotics Competitions}{46}{chapter.14}%
+\contentsline {chapter}{\numberline {15}Conclusion}{47}{chapter.15}%

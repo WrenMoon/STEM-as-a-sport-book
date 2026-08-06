@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  5 AUG 2026 17:34
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  6 AUG 2026 17:34
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1236,15 +1236,15 @@ LaTeX Font Info:    ... okay on input line 49.
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: twoside 
-* h-part:(L,W,R)=(147.0697pt, 332.44246pt, 118.16104pt)
-* v-part:(T,H,B)=(155.01945pt, 534.79756pt, 155.01945pt)
-* \paperwidth=597.6732pt
-* \paperheight=844.83647pt
+* h-part:(L,W,R)=(72.26999pt, 332.44246pt, 28.90755pt)
+* v-part:(T,H,B)=(39.74872pt, 534.79756pt, 39.74872pt)
+* \paperwidth=433.62pt
+* \paperheight=614.295pt
 * \textwidth=332.44246pt
 * \textheight=534.79756pt
-* \oddsidemargin=74.79971pt
-* \evensidemargin=45.89105pt
-* \topmargin=50.87567pt
+* \oddsidemargin=0.0pt
+* \evensidemargin=-43.36244pt
+* \topmargin=-64.39507pt
 * \headheight=12.0pt
 * \headsep=19.8738pt
 * \topskip=11.0pt
@@ -1697,16 +1697,48 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 \openout2 = chapters/chapter6_skills.aux
  (./chapters/chapter6_skills.tex
 Chapter 6.
-) [34
+[34
 
 
 
 
 ]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[35]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[36]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[37])
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[38]
 \openout2 = chapters/chapter7_esports.aux
  (./chapters/chapter7_esports.tex
 Chapter 7.
-) [35
+) [39
 
 
 
@@ -1715,7 +1747,7 @@ Chapter 7.
 \openout2 = chapters/chapter8_strategy.aux
  (./chapters/chapter8_strategy.tex
 Chapter 8.
-) [36
+) [40
 
 
 
@@ -1724,7 +1756,7 @@ Chapter 8.
 \openout2 = chapters/chapter9_sportsmanship.aux
  (./chapters/chapter9_sportsmanship.tex
 Chapter 9.
-) [37
+) [41
 
 
 
@@ -1733,7 +1765,7 @@ Chapter 9.
 \openout2 = chapters/chapter10_wellbeing.aux
  (./chapters/chapter10_wellbeing.tex
 Chapter 10.
-) [38
+) [42
 
 
 
@@ -1742,7 +1774,7 @@ Chapter 10.
 \openout2 = chapters/chapter11_spectator.aux
  (./chapters/chapter11_spectator.tex
 Chapter 11.
-) [39
+) [43
 
 
 
@@ -1751,7 +1783,7 @@ Chapter 11.
 \openout2 = chapters/chapter12_technology.aux
  (./chapters/chapter12_technology.tex
 Chapter 12.
-) [40
+) [44
 
 
 
@@ -1760,7 +1792,7 @@ Chapter 12.
 \openout2 = chapters/chapter13_category.aux
  (./chapters/chapter13_category.tex
 Chapter 13.
-) [41
+) [45
 
 
 
@@ -1769,7 +1801,7 @@ Chapter 13.
 \openout2 = chapters/chapter14_future.aux
  (./chapters/chapter14_future.tex
 Chapter 14.
-) [42
+) [46
 
 
 
@@ -1778,7 +1810,7 @@ Chapter 14.
 \openout2 = chapters/chapter15_conclusion.aux
  (./chapters/chapter15_conclusion.tex
 Chapter 15.
-) [43
+) [47
 
 
 
@@ -1788,7 +1820,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-) [44
+) [48
 
 
 
@@ -1798,23 +1830,23 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: 30DCEBA920F7446ABFDC940B6F378602;7046.
+(rerunfilecheck)             Checksum: 3796CFE01382A71CB3DA7E5DCF5B8E88;7516.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46515 strings out of 476553
+ 46528 strings out of 476553
  125236,1977958 words of node,token memory allocated
- 1666 words of node memory still in use:
-   32 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 4 glyph, 91 attribute, 99 glue_spec, 91 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:1,2:727,3:419,4:160,5:589,6:79,7:5462,8:72,9:563,10:14,11:497
- 66951 multiletter control sequences out of 65536+600000
+ 1664 words of node memory still in use:
+   32 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 1 margin_kern, 5 glyph, 89 attribute, 99 glue_spec, 89 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
+   avail lists: 1:1,2:731,3:419,4:159,5:592,6:79,7:5461,8:72,9:563,10:14,11:497
+ 66954 multiletter control sequences out of 65536+600000
  102 fonts using 11887671 bytes
  95i,12n,115p,1033b,550s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf>
-Output written on sports.pdf (50 pages, 134424 bytes).
+Output written on sports.pdf (54 pages, 145122 bytes).
 
-PDF statistics: 517 PDF objects out of 1000 (max. 8388607)
- 422 compressed objects within 5 object streams
- 97 named destinations out of 1000 (max. 131072)
- 536 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 552 PDF objects out of 1000 (max. 8388607)
+ 453 compressed objects within 5 object streams
+ 107 named destinations out of 1000 (max. 131072)
+ 560 words of extra memory for PDF output out of 10000 (max. 100000000)
 
