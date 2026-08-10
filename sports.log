@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  6 AUG 2026 17:34
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  10 AUG 2026 17:28
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1738,16 +1738,36 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 \openout2 = chapters/chapter7_esports.aux
  (./chapters/chapter7_esports.tex
 Chapter 7.
-) [39
+[39
 
 
 
 
 ]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[40])
+Overfull \hbox (6.53413pt too wide) in paragraph at lines 90--70
+[]\TU/TeXGyrePagellaX(0)/m/n/10.95 This dis-tinc-tion helps us see an im-por-tant dif-fer-ence be-tween robotics
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[41]
 \openout2 = chapters/chapter8_strategy.aux
  (./chapters/chapter8_strategy.tex
 Chapter 8.
-) [40
+) [42
 
 
 
@@ -1756,7 +1776,7 @@ Chapter 8.
 \openout2 = chapters/chapter9_sportsmanship.aux
  (./chapters/chapter9_sportsmanship.tex
 Chapter 9.
-) [41
+) [43
 
 
 
@@ -1765,7 +1785,7 @@ Chapter 9.
 \openout2 = chapters/chapter10_wellbeing.aux
  (./chapters/chapter10_wellbeing.tex
 Chapter 10.
-) [42
+) [44
 
 
 
@@ -1774,7 +1794,7 @@ Chapter 10.
 \openout2 = chapters/chapter11_spectator.aux
  (./chapters/chapter11_spectator.tex
 Chapter 11.
-) [43
+) [45
 
 
 
@@ -1783,7 +1803,7 @@ Chapter 11.
 \openout2 = chapters/chapter12_technology.aux
  (./chapters/chapter12_technology.tex
 Chapter 12.
-) [44
+) [46
 
 
 
@@ -1792,7 +1812,7 @@ Chapter 12.
 \openout2 = chapters/chapter13_category.aux
  (./chapters/chapter13_category.tex
 Chapter 13.
-) [45
+) [47
 
 
 
@@ -1801,7 +1821,7 @@ Chapter 13.
 \openout2 = chapters/chapter14_future.aux
  (./chapters/chapter14_future.tex
 Chapter 14.
-) [46
+) [48
 
 
 
@@ -1810,7 +1830,7 @@ Chapter 14.
 \openout2 = chapters/chapter15_conclusion.aux
  (./chapters/chapter15_conclusion.tex
 Chapter 15.
-) [47
+) [49
 
 
 
@@ -1820,7 +1840,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-) [48
+) [50
 
 
 
@@ -1830,23 +1850,23 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: 3796CFE01382A71CB3DA7E5DCF5B8E88;7516.
+(rerunfilecheck)             Checksum: E15009E1FEA5481514C2E47DDE60BB8C;7848.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46528 strings out of 476553
+ 46533 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1664 words of node memory still in use:
    32 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 1 margin_kern, 5 glyph, 89 attribute, 99 glue_spec, 89 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
    avail lists: 1:1,2:731,3:419,4:159,5:592,6:79,7:5461,8:72,9:563,10:14,11:497
- 66954 multiletter control sequences out of 65536+600000
+ 66955 multiletter control sequences out of 65536+600000
  102 fonts using 11887671 bytes
  95i,12n,115p,1033b,550s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf>
-Output written on sports.pdf (54 pages, 145122 bytes).
+Output written on sports.pdf (56 pages, 151902 bytes).
 
-PDF statistics: 552 PDF objects out of 1000 (max. 8388607)
- 453 compressed objects within 5 object streams
- 107 named destinations out of 1000 (max. 131072)
- 560 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 566 PDF objects out of 1000 (max. 8388607)
+ 465 compressed objects within 5 object streams
+ 111 named destinations out of 1000 (max. 131072)
+ 568 words of extra memory for PDF output out of 10000 (max. 100000000)
 

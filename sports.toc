@@ -27,12 +27,13 @@
 \contentsline {section}{\numberline {6.1}Teamwork}{35}{section.6.1}%
 \contentsline {section}{\numberline {6.2}More Than Just Teamwork}{36}{section.6.2}%
 \contentsline {section}{\numberline {6.3}Winning, Losing, and Learning}{37}{section.6.3}%
-\contentsline {chapter}{\numberline {7}Online Games and Esports as a Comparison}{39}{chapter.7}%
-\contentsline {chapter}{\numberline {8}Strategy, Pressure, and Performance}{40}{chapter.8}%
-\contentsline {chapter}{\numberline {9}Sportsmanship and the Psychology of Competition}{41}{chapter.9}%
-\contentsline {chapter}{\numberline {10}Mental Well-being in Competitive Environments}{42}{chapter.10}%
-\contentsline {chapter}{\numberline {11}Spectator Experience: Is It a Sport to Watch?}{43}{chapter.11}%
-\contentsline {chapter}{\numberline {12}Technology as the Playing Field}{44}{chapter.12}%
-\contentsline {chapter}{\numberline {13}Sport, Esport, or a New Category?}{45}{chapter.13}%
-\contentsline {chapter}{\numberline {14}The Future of Robotics Competitions}{46}{chapter.14}%
-\contentsline {chapter}{\numberline {15}Conclusion}{47}{chapter.15}%
+\contentsline {chapter}{\numberline {7}Esports: Competition Beyond the Physical Field}{39}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Different Games, Different Forms of Competition}{40}{section.7.1}%
+\contentsline {chapter}{\numberline {8}Strategy, Pressure, and Performance}{42}{chapter.8}%
+\contentsline {chapter}{\numberline {9}Sportsmanship and the Psychology of Competition}{43}{chapter.9}%
+\contentsline {chapter}{\numberline {10}Mental Well-being in Competitive Environments}{44}{chapter.10}%
+\contentsline {chapter}{\numberline {11}Spectator Experience: Is It a Sport to Watch?}{45}{chapter.11}%
+\contentsline {chapter}{\numberline {12}Technology as the Playing Field}{46}{chapter.12}%
+\contentsline {chapter}{\numberline {13}Sport, Esport, or a New Category?}{47}{chapter.13}%
+\contentsline {chapter}{\numberline {14}The Future of Robotics Competitions}{48}{chapter.14}%
+\contentsline {chapter}{\numberline {15}Conclusion}{49}{chapter.15}%
