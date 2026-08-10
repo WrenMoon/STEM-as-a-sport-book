@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  10 AUG 2026 17:28
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  10 AUG 2026 17:31
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1850,7 +1850,7 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: E15009E1FEA5481514C2E47DDE60BB8C;7848.
+(rerunfilecheck)             Checksum: A562FB64187C12024F8454E4F001EACC;7730.
 )
 
 Here is how much of LuaTeX's memory you used:
@@ -1863,7 +1863,7 @@ Here is how much of LuaTeX's memory you used:
  102 fonts using 11887671 bytes
  95i,12n,115p,1033b,550s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf>
-Output written on sports.pdf (56 pages, 151902 bytes).
+Output written on sports.pdf (56 pages, 151877 bytes).
 
 PDF statistics: 566 PDF objects out of 1000 (max. 8388607)
  465 compressed objects within 5 object streams

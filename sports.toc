@@ -28,7 +28,7 @@
 \contentsline {section}{\numberline {6.2}More Than Just Teamwork}{36}{section.6.2}%
 \contentsline {section}{\numberline {6.3}Winning, Losing, and Learning}{37}{section.6.3}%
 \contentsline {chapter}{\numberline {7}Esports: Competition Beyond the Physical Field}{39}{chapter.7}%
-\contentsline {section}{\numberline {7.1}Different Games, Different Forms of Competition}{40}{section.7.1}%
+\contentsline {section}{\numberline {7.1}A Closer Look at Esports}{40}{section.7.1}%
 \contentsline {chapter}{\numberline {8}Strategy, Pressure, and Performance}{42}{chapter.8}%
 \contentsline {chapter}{\numberline {9}Sportsmanship and the Psychology of Competition}{43}{chapter.9}%
 \contentsline {chapter}{\numberline {10}Mental Well-being in Competitive Environments}{44}{chapter.10}%
