@@ -29,11 +29,17 @@
 \contentsline {section}{\numberline {6.3}Winning, Losing, and Learning}{37}{section.6.3}%
 \contentsline {chapter}{\numberline {7}Esports: Competition Beyond the Physical Field}{39}{chapter.7}%
 \contentsline {section}{\numberline {7.1}A Closer Look at Esports}{40}{section.7.1}%
-\contentsline {chapter}{\numberline {8}Strategy, Pressure, and Performance}{42}{chapter.8}%
-\contentsline {chapter}{\numberline {9}Sportsmanship and the Psychology of Competition}{43}{chapter.9}%
-\contentsline {chapter}{\numberline {10}Mental Well-being in Competitive Environments}{44}{chapter.10}%
-\contentsline {chapter}{\numberline {11}Spectator Experience: Is It a Sport to Watch?}{45}{chapter.11}%
-\contentsline {chapter}{\numberline {12}Technology as the Playing Field}{46}{chapter.12}%
-\contentsline {chapter}{\numberline {13}Sport, Esport, or a New Category?}{47}{chapter.13}%
-\contentsline {chapter}{\numberline {14}The Future of Robotics Competitions}{48}{chapter.14}%
-\contentsline {chapter}{\numberline {15}Conclusion}{49}{chapter.15}%
+\contentsline {chapter}{\numberline {8}Who Decides Who Wins?}{42}{chapter.8}%
+\contentsline {section}{\numberline {8.1}When Judges Decide}{42}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Breaking the Usual Idea of Sport}{43}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Is the Scoreboard Always the Same?}{43}{section.8.3}%
+\contentsline {section}{\numberline {8.4}A New Game Every Year}{44}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Does Changing the Game Make It Less of a Sport?}{45}{section.8.5}%
+\contentsline {section}{\numberline {8.6}The Score Is Only the Beginning}{45}{section.8.6}%
+\contentsline {chapter}{\numberline {9}Sportsmanship and the Psychology of Competition}{47}{chapter.9}%
+\contentsline {chapter}{\numberline {10}Mental Well-being in Competitive Environments}{48}{chapter.10}%
+\contentsline {chapter}{\numberline {11}Spectator Experience: Is It a Sport to Watch?}{49}{chapter.11}%
+\contentsline {chapter}{\numberline {12}Technology as the Playing Field}{50}{chapter.12}%
+\contentsline {chapter}{\numberline {13}Sport, Esport, or a New Category?}{51}{chapter.13}%
+\contentsline {chapter}{\numberline {14}The Future of Robotics Competitions}{52}{chapter.14}%
+\contentsline {chapter}{\numberline {15}Conclusion}{53}{chapter.15}%

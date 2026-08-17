@@ -306,7 +306,7 @@ INPUT ./chapters/chapter4_human.aux
 INPUT ./chapters/chapter5_training.aux
 INPUT ./chapters/chapter6_skills.aux
 INPUT ./chapters/chapter7_esports.aux
-INPUT ./chapters/chapter8_strategy.aux
+INPUT ./chapters/chapter8_rules.aux
 INPUT ./chapters/chapter9_sportsmanship.aux
 INPUT ./chapters/chapter10_wellbeing.aux
 INPUT ./chapters/chapter11_spectator.aux
@@ -445,8 +445,8 @@ OUTPUT chapters/chapter6_skills.aux
 INPUT ./chapters/chapter6_skills.tex
 OUTPUT chapters/chapter7_esports.aux
 INPUT ./chapters/chapter7_esports.tex
-OUTPUT chapters/chapter8_strategy.aux
-INPUT ./chapters/chapter8_strategy.tex
+OUTPUT chapters/chapter8_rules.aux
+INPUT ./chapters/chapter8_rules.tex
 OUTPUT chapters/chapter9_sportsmanship.aux
 INPUT ./chapters/chapter9_sportsmanship.tex
 OUTPUT chapters/chapter10_wellbeing.aux
@@ -472,7 +472,7 @@ INPUT ./chapters/chapter4_human.aux
 INPUT ./chapters/chapter5_training.aux
 INPUT ./chapters/chapter6_skills.aux
 INPUT ./chapters/chapter7_esports.aux
-INPUT ./chapters/chapter8_strategy.aux
+INPUT ./chapters/chapter8_rules.aux
 INPUT ./chapters/chapter9_sportsmanship.aux
 INPUT ./chapters/chapter10_wellbeing.aux
 INPUT ./chapters/chapter11_spectator.aux
