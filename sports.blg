@@ -10,18 +10,12 @@ A level-1 auxiliary file: chapters/chapter5_training.aux
 A level-1 auxiliary file: chapters/chapter6_skills.aux
 A level-1 auxiliary file: chapters/chapter7_esports.aux
 A level-1 auxiliary file: chapters/chapter8_rules.aux
-A level-1 auxiliary file: chapters/chapter9_sportsmanship.aux
-A level-1 auxiliary file: chapters/chapter10_wellbeing.aux
-A level-1 auxiliary file: chapters/chapter11_spectator.aux
-A level-1 auxiliary file: chapters/chapter12_technology.aux
-A level-1 auxiliary file: chapters/chapter13_category.aux
-A level-1 auxiliary file: chapters/chapter14_future.aux
-A level-1 auxiliary file: chapters/chapter15_conclusion.aux
+A level-1 auxiliary file: chapters/chapter9_answer.aux
 The style file: elsart-harv.bst
 Database file #1: sports.bib
 You've used 8 entries,
             2824 wiz_defined-function locations,
-            697 strings with 6039 characters,
+            691 strings with 5842 characters,
 and the built_in function-call counts, 2712 in all, are:
 = -- 285
 > -- 82
