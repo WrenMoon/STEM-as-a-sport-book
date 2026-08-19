@@ -11,11 +11,12 @@ A level-1 auxiliary file: chapters/chapter6_skills.aux
 A level-1 auxiliary file: chapters/chapter7_esports.aux
 A level-1 auxiliary file: chapters/chapter8_rules.aux
 A level-1 auxiliary file: chapters/chapter9_answer.aux
+A level-1 auxiliary file: chapters/chapter10_india.aux
 The style file: elsart-harv.bst
 Database file #1: sports.bib
 You've used 8 entries,
             2824 wiz_defined-function locations,
-            691 strings with 5842 characters,
+            692 strings with 5870 characters,
 and the built_in function-call counts, 2712 in all, are:
 = -- 285
 > -- 82

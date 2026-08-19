@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  19 AUG 2026 16:53
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  19 AUG 2026 17:29
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1180,7 +1180,7 @@ Package fontspec Info: Font family 'TeXGyrePagellaX(0)' created for font
 
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... none found.
- (./sports.aux (./chapters/foreword.aux) (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_answer.aux))
+ (./sports.aux (./chapters/foreword.aux) (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_answer.aux) (./chapters/chapter10_india.aux))
 \openout1 = sports.aux
 
 LaTeX Font Info:    Checking defaults for OML/npxmi/m/it on input line 49.
@@ -1327,8 +1327,15 @@ Package fontspec Info: Font family 'NotoColorEmoji(0)' created for font 'Noto
 (fontspec)             <->"NotoColorEmoji:mode=harf;script=DFLT;language=dflt;"
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
- (./sports.toc
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 1.
+ [1
+
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] (./chapters/copy_right.tex
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmtt' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 13.
  (/usr/share/texmf/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ) (/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-LatinModernRoman.cfg
@@ -1338,21 +1345,37 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmr' (encoding: OT1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    Trying to load font information for U+npxmia on input line 1.
+LaTeX Font Info:    Trying to load font information for U+npxmia on input line 13.
  (/usr/share/texlive/texmf-dist/tex/latex/newpx/unpxmia.fd
 File: unpxmia.fd 2013/03/24 Fontinst v1.933 font definitions for U/npxmia.
 )
-LaTeX Font Info:    Trying to load font information for U+npxsym on input line 1.
+LaTeX Font Info:    Trying to load font information for U+npxsym on input line 13.
  (/usr/share/texlive/texmf-dist/tex/latex/newpx/unpxsym.fd
 File: unpxsym.fd 2023/08/16 Fontinst v1.933 font definitions for U/npxsym.
 )
-LaTeX Font Info:    Trying to load font information for U+npxsyc on input line 1.
+LaTeX Font Info:    Trying to load font information for U+npxsyc on input line 13.
  (/usr/share/texlive/texmf-dist/tex/latex/newpx/unpxsyc.fd
 File: unpxsyc.fd 2013/03/24 Fontinst v1.933 font definitions for U/npxsyc.
-) [1
+)
+Underfull \hbox (badness 10000) in paragraph at lines 23--31
+
+ []
+
+[2
 
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}])
+]) (./sports.toc [3
+
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[4])
 \tf@toc=\write6
 
 \openout6 = sports.toc
@@ -1364,7 +1387,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[2] (./chapters/preface.tex [3
+[5] (./chapters/preface.tex [6
 
 ])
 
@@ -1374,13 +1397,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[4]
+[7]
 \openout2 = chapters/foreword.aux
- (./chapters/foreword.tex) [5
-
-
-] [6
-
+ (./chapters/foreword.tex) [8
 
 
 ]
@@ -1390,6 +1409,9 @@ Chapter 1.
 
 warning  (pdf backend): ignoring duplicate destination with the name 'page.1'
 [1
+
+
+
 
 
 ]
@@ -1451,6 +1473,8 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
+
+warning  (pdf backend): ignoring duplicate destination with the name 'page.7'
 [7]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1459,6 +1483,8 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
+
+warning  (pdf backend): ignoring duplicate destination with the name 'page.8'
 [8])
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1857,38 +1883,79 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[52] (./sports.bbl
-Package microtype Info: Loading generic protrusion settings for font family
-(microtype)             `lmtt' (encoding: TU).
-(microtype)             For optimal results, create family-specific settings.
-(microtype)             See the microtype manual for details.
-) [53
+[52]
+\openout2 = chapters/chapter10_india.aux
+ (./chapters/chapter10_india.tex
+Chapter 10.
+
+Overfull \hbox (10.20163pt too wide) in paragraph at lines 18--22
+[]\TU/TeXGyrePagellaX(0)/m/n/10.95 The scale of these com-pe-ti-tions tells us some-thing im-por-tant. Robotics
+ []
+
+[53
 
 
 
-] (./sports.aux (./chapters/foreword.aux) (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_answer.aux))
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[54]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[55]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[56])
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[57] (./sports.bbl) [58
+
+
+
+] (./sports.aux (./chapters/foreword.aux) (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_answer.aux) (./chapters/chapter10_india.aux))
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: CF22F5D5C7865D0C94CF0484B874D548;8398.
+(rerunfilecheck)             Checksum: 4F3F9AC786028EF32342590562A68BB8;9988.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46312 strings out of 476553
+ 46514 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1664 words of node memory still in use:
    32 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 1 margin_kern, 5 glyph, 89 attribute, 99 glue_spec, 89 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:1,2:858,3:419,4:159,5:592,6:79,7:5461,8:72,9:563,10:14,11:497
- 66852 multiletter control sequences out of 65536+600000
- 102 fonts using 11887671 bytes
+   avail lists: 1:1,2:1053,3:419,4:146,5:592,6:95,7:5461,8:72,9:582,10:14,11:497
+ 66957 multiletter control sequences out of 65536+600000
+ 175 fonts using 18472831 bytes
  95i,12n,115p,1033b,550s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf>
-Output written on sports.pdf (59 pages, 172244 bytes).
+</usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono9-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf>
+Output written on sports.pdf (66 pages, 191631 bytes).
 
-PDF statistics: 603 PDF objects out of 1000 (max. 8388607)
- 499 compressed objects within 5 object streams
- 119 named destinations out of 1000 (max. 131072)
- 608 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 682 PDF objects out of 1000 (max. 8388607)
+ 567 compressed objects within 6 object streams
+ 132 named destinations out of 1000 (max. 131072)
+ 672 words of extra memory for PDF output out of 10000 (max. 100000000)
 

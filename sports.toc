@@ -1,5 +1,5 @@
-\contentsline {chapter}{Preface}{3}{chapter*.1}%
-\contentsline {chapter}{Foreword}{5}{chapter*.2}%
+\contentsline {chapter}{Preface}{6}{chapter*.1}%
+\contentsline {chapter}{Foreword}{8}{chapter*.2}%
 \contentsline {chapter}{\numberline {1}Introduction: The Question That Started It All}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Can a Robotics Competition Be Considered a Sport?}{2}{section.1.1}%
 \contentsline {chapter}{\numberline {2}What Is a Sport?}{5}{chapter.2}%
@@ -42,3 +42,11 @@
 \contentsline {section}{\numberline {9.6}Sport, Competition, or Something New?}{49}{section.9.6}%
 \contentsline {section}{\numberline {9.7}Looking Ahead}{50}{section.9.7}%
 \contentsline {section}{\numberline {9.8}And the Answer Is...}{51}{section.9.8}%
+\contentsline {chapter}{\numberline {10}Robotics Is Already a Global Competition}{53}{chapter.10}%
+\contentsline {section}{\numberline {10.1}A Competition Without Borders}{53}{section.10.1}%
+\contentsline {section}{\numberline {10.2}A New Challenge Every Year}{54}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Countries Are Taking Notice}{54}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Team India's Effort}{55}{section.10.4}%
+\contentsline {section}{\numberline {10.5}More Than a Competition}{55}{section.10.5}%
+\contentsline {section}{\numberline {10.6}What Could the Future Look Like?}{56}{section.10.6}%
+\contentsline {section}{\numberline {10.7}A Bigger Question}{57}{section.10.7}%
