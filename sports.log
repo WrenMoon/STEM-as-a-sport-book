@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  19 AUG 2026 17:29
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  20 AUG 2026 17:25
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1367,15 +1367,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 23--31
 ]) (./sports.toc [3
 
 
-]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 13.59999pt, for example:
-(fancyhdr)                \setlength{\headheight}{13.59999pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
-
-[4])
+])
 \tf@toc=\write6
 
 \openout6 = sports.toc
@@ -1387,7 +1379,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[5] (./chapters/preface.tex [6
+[4] (./chapters/preface.tex [5
 
 ])
 
@@ -1397,9 +1389,13 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[7]
+[6]
 \openout2 = chapters/foreword.aux
- (./chapters/foreword.tex) [8
+ (./chapters/foreword.tex) [7
+
+
+] [8
+
 
 
 ]
@@ -1409,9 +1405,6 @@ Chapter 1.
 
 warning  (pdf backend): ignoring duplicate destination with the name 'page.1'
 [1
-
-
-
 
 
 ]
@@ -1888,7 +1881,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
  (./chapters/chapter10_india.tex
 Chapter 10.
 
-Overfull \hbox (10.20163pt too wide) in paragraph at lines 18--22
+Overfull \hbox (10.20163pt too wide) in paragraph at lines 20--24
 []\TU/TeXGyrePagellaX(0)/m/n/10.95 The scale of these com-pe-ti-tions tells us some-thing im-por-tant. Robotics
  []
 
@@ -1906,6 +1899,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [54]
+Underfull \vbox (badness 2512) has occurred while \output is active []
+
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1939,23 +1935,23 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: 4F3F9AC786028EF32342590562A68BB8;9988.
+(rerunfilecheck)             Checksum: A83D0600041B52E61A4E98BA4B31757C;9376.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46514 strings out of 476553
+ 46508 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1664 words of node memory still in use:
    32 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 4 kern, 1 penalty, 1 margin_kern, 5 glyph, 89 attribute, 99 glue_spec, 89 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:1,2:1053,3:419,4:146,5:592,6:95,7:5461,8:72,9:582,10:14,11:497
- 66957 multiletter control sequences out of 65536+600000
+   avail lists: 1:1,2:1018,3:419,4:144,5:592,6:92,7:5461,8:72,9:573,10:14,11:497
+ 66954 multiletter control sequences out of 65536+600000
  175 fonts using 18472831 bytes
  95i,12n,115p,1033b,550s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono9-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf>
-Output written on sports.pdf (66 pages, 191631 bytes).
+Output written on sports.pdf (66 pages, 189946 bytes).
 
-PDF statistics: 682 PDF objects out of 1000 (max. 8388607)
- 567 compressed objects within 6 object streams
- 132 named destinations out of 1000 (max. 131072)
- 672 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 666 PDF objects out of 1000 (max. 8388607)
+ 551 compressed objects within 6 object streams
+ 129 named destinations out of 1000 (max. 131072)
+ 648 words of extra memory for PDF output out of 10000 (max. 100000000)
 
