@@ -308,7 +308,8 @@ INPUT ./chapters/chapter6_skills.aux
 INPUT ./chapters/chapter7_esports.aux
 INPUT ./chapters/chapter8_rules.aux
 INPUT ./chapters/chapter9_answer.aux
-INPUT ./chapters/chapter10_india.aux
+INPUT ./chapters/chapter10_recog.aux
+INPUT ./chapters/chapter11_india.aux
 OUTPUT sports.aux
 INPUT /usr/share/texlive/texmf-dist/tex/latex/newpx/omlnpxmi.fd
 INPUT /usr/share/texlive/texmf-dist/tex/latex/base/ts1cmr.fd
@@ -520,6 +521,8 @@ OUTPUT chapters/foreword.aux
 INPUT ./chapters/foreword.tex
 OUTPUT chapters/chapter1_intro.aux
 INPUT ./chapters/chapter1_intro.tex
+INPUT ./pics/ch1_question.png
+INPUT ./pics/ch1_question.png
 OUTPUT chapters/chapter2_sport.aux
 INPUT ./chapters/chapter2_sport.tex
 OUTPUT chapters/chapter3_robotics.aux
@@ -536,8 +539,10 @@ OUTPUT chapters/chapter8_rules.aux
 INPUT ./chapters/chapter8_rules.tex
 OUTPUT chapters/chapter9_answer.aux
 INPUT ./chapters/chapter9_answer.tex
-OUTPUT chapters/chapter10_india.aux
-INPUT ./chapters/chapter10_india.tex
+OUTPUT chapters/chapter10_recog.aux
+INPUT ./chapters/chapter10_recog.tex
+OUTPUT chapters/chapter11_india.aux
+INPUT ./chapters/chapter11_india.tex
 INPUT ./sports.bbl
 INPUT /home/aparna/.texlive2023/texmf-var/luatex-cache/generic/fonts/otl/lmmono10-regular.luc
 INPUT ./sports.aux
@@ -551,5 +556,6 @@ INPUT ./chapters/chapter6_skills.aux
 INPUT ./chapters/chapter7_esports.aux
 INPUT ./chapters/chapter8_rules.aux
 INPUT ./chapters/chapter9_answer.aux
-INPUT ./chapters/chapter10_india.aux
+INPUT ./chapters/chapter10_recog.aux
+INPUT ./chapters/chapter11_india.aux
 INPUT ./sports.out

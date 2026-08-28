@@ -1,5 +1,5 @@
-\contentsline {chapter}{Preface}{5}{chapter*.1}%
-\contentsline {chapter}{Foreword}{7}{chapter*.2}%
+\contentsline {chapter}{Preface}{6}{chapter*.1}%
+\contentsline {chapter}{Foreword}{8}{chapter*.2}%
 \contentsline {chapter}{\numberline {1}Introduction: The Question That Started It All}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Can a Robotics Competition Be Considered a Sport?}{2}{section.1.1}%
 \contentsline {chapter}{\numberline {2}What Is a Sport?}{5}{chapter.2}%
@@ -42,8 +42,18 @@
 \contentsline {section}{\numberline {9.6}Sport, Competition, or Something New?}{49}{section.9.6}%
 \contentsline {section}{\numberline {9.7}Looking Ahead}{50}{section.9.7}%
 \contentsline {section}{\numberline {9.8}And the Answer Is...}{51}{section.9.8}%
-\contentsline {chapter}{\numberline {10}Robotics Is Already a Global Competition}{53}{chapter.10}%
-\contentsline {section}{\numberline {10.1}A Competition Without Borders}{53}{section.10.1}%
-\contentsline {section}{\numberline {10.2}Countries Are Taking Notice}{54}{section.10.2}%
-\contentsline {section}{\numberline {10.3}Team India's Effort}{55}{section.10.3}%
-\contentsline {section}{\numberline {10.4}A Bigger Question}{56}{section.10.4}%
+\contentsline {chapter}{\numberline {10}Recognition: An Opportunity or a Challenge?}{53}{chapter.10}%
+\contentsline {section}{\numberline {10.1}What Could Recognition Change?}{54}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Recognition Is Not the Same as Reward}{54}{section.10.2}%
+\contentsline {section}{\numberline {10.3}But Which Robotics?}{55}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Who Makes the Rules?}{56}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Who Will Judge the Competition?}{57}{section.10.5}%
+\contentsline {section}{\numberline {10.6}What Can Snooker Teach Us?}{57}{section.10.6}%
+\contentsline {section}{\numberline {10.7}The Cost of Recognition}{58}{section.10.7}%
+\contentsline {section}{\numberline {10.8}An Opportunity Worth Exploring}{58}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Recognition: The Beginning, Not the End}{59}{section.10.9}%
+\contentsline {chapter}{\numberline {11}Robotics Is Already a Global Competition}{61}{chapter.11}%
+\contentsline {section}{\numberline {11.1}A Competition Without Borders}{61}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Countries Are Taking Notice}{62}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Team India's Effort}{63}{section.11.3}%
+\contentsline {section}{\numberline {11.4}A Bigger Question}{64}{section.11.4}%
