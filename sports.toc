@@ -55,5 +55,7 @@
 \contentsline {chapter}{\numberline {11}Robotics Is Already a Global Competition}{61}{chapter.11}%
 \contentsline {section}{\numberline {11.1}A Competition Without Borders}{61}{section.11.1}%
 \contentsline {section}{\numberline {11.2}Countries Are Taking Notice}{62}{section.11.2}%
-\contentsline {section}{\numberline {11.3}Team India's Effort}{63}{section.11.3}%
-\contentsline {section}{\numberline {11.4}A Bigger Question}{64}{section.11.4}%
+\contentsline {section}{\numberline {11.3}Team India's effort}{63}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Team India 2026}{65}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Five Members, One Team}{66}{section.11.5}%
+\contentsline {section}{\numberline {11.6}A Bigger Question}{67}{section.11.6}%
