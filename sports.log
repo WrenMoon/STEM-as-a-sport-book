@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  2 SEP 2026 11:04
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  2 SEP 2026 12:12
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1428,18 +1428,18 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 warning  (pdf backend): ignoring duplicate destination with the name 'page.2'
 [2]
-<./pics/ch1_question.png, id=399, 846.16125pt x 879.285pt>
+<./pics/ch1_question.png, id=400, 846.16125pt x 879.285pt>
 File: ./pics/ch1_question.png Graphic file (type png)
 <use ./pics/ch1_question.png>
-Package luatex.def Info: ./pics/ch1_question.png  used on input line 77.
+Package luatex.def Info: ./pics/ch1_question.png  used on input line 80.
 (luatex.def)             Requested size: 162.89862pt x 169.26624pt.
 
-Overfull \hbox (3.32767pt too wide) in paragraph at lines 77--80
+Overfull \hbox (3.32767pt too wide) in paragraph at lines 80--83
  [][] 
  []
 
 
-Underfull \hbox (badness 1082) in paragraph at lines 93--97
+Underfull \hbox (badness 1082) in paragraph at lines 96--100
 \TU/TeXGyrePagellaX(0)/m/n/10.95 pro-gram-ming, and en-gi-neer-ing.
  []
 
@@ -1714,7 +1714,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [31]
-Overfull \hbox (0.51805pt too wide) in paragraph at lines 79--80
+Overfull \hbox (0.51805pt too wide) in paragraph at lines 91--92
 []\TU/TeXGyrePagellaX(0)/m/n/10.95 This com-mit-ment to con-tin-u-ous im-prove-ment is one of the strongest
  []
 
@@ -1942,7 +1942,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[57]
+[57
+
+]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1950,11 +1952,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[58]
-Overfull \hbox (1.72783pt too wide) in paragraph at lines 264--268
-\TU/TeXGyrePagellaX(0)/m/n/10.95 rules, scor-ing and in-ter-na-tional par-tic-i-pa-tion, we have seen that robotics
- []
-
+[58])
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1962,15 +1960,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[59])
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 13.59999pt, for example:
-(fancyhdr)                \setlength{\headheight}{13.59999pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
-
-[60]
+[59]
 \openout2 = chapters/chapter11_recog.aux
  (./chapters/chapter11_recog.tex
 Chapter 11.
@@ -1979,12 +1969,20 @@ Overfull \hbox (5.94444pt too wide) in paragraph at lines 15--18
 []\TU/TeXGyrePagellaX(0)/m/n/10.95 When I started par-tic-i-pat-ing in robotics com-pe-ti-tions, I never thought
  []
 
-[61
+[60
 
 
 
 
 ]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[61]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -2009,15 +2007,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [64]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 13.59999pt, for example:
-(fancyhdr)                \setlength{\headheight}{13.59999pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
-
-[65]
-Overfull \hbox (1.86026pt too wide) in paragraph at lines 227--229
+Overfull \hbox (1.86026pt too wide) in paragraph at lines 245--247
 []\TU/TeXGyrePagellaX(0)/m/n/10.95 If ev-ery com-pe-ti-tion has to fol-low the same struc-ture, would robotics
  []
 
@@ -2028,7 +2018,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[66]
+[65]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -2036,7 +2026,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[67])
+[66])
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -2044,7 +2034,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[68] (./sports.bbl) [69
+[67] (./sports.bbl) [68
 
 
 
@@ -2054,11 +2044,11 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: A78C36632A26BD804583D1A4A729D27C;11852.
+(rerunfilecheck)             Checksum: FAC2C9E324C854FD987D03BB7E08C703;11931.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46612 strings out of 476553
+ 46642 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1657 words of node memory still in use:
    31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 90 attribute, 99 glue_spec, 90 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
@@ -2067,10 +2057,10 @@ Here is how much of LuaTeX's memory you used:
  179 fonts using 19413567 bytes
  95i,12n,115p,1033b,552s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono9-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (77 pages, 546610 bytes).
+Output written on sports.pdf (76 pages, 544521 bytes).
 
-PDF statistics: 782 PDF objects out of 1000 (max. 8388607)
- 651 compressed objects within 7 object streams
- 153 named destinations out of 1000 (max. 131072)
+PDF statistics: 810 PDF objects out of 1000 (max. 8388607)
+ 680 compressed objects within 7 object streams
+ 183 named destinations out of 1000 (max. 131072)
  744 words of extra memory for PDF output out of 10000 (max. 100000000)
 
