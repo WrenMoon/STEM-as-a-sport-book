@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  31 AUG 2026 17:44
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  2 SEP 2026 11:04
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1180,7 +1180,7 @@ Package fontspec Info: Font family 'TeXGyrePagellaX(0)' created for font
 
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... none found.
- (./sports.aux (./chapters/foreword.aux) (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_answer.aux) (./chapters/chapter10_recog.aux) (./chapters/chapter11_india.aux))
+ (./sports.aux (./chapters/foreword.aux) (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_answer.aux) (./chapters/chapter10_india.aux) (./chapters/chapter11_recog.aux))
 \openout1 = sports.aux
 
 LaTeX Font Info:    Checking defaults for OML/npxmi/m/it on input line 49.
@@ -1902,14 +1902,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [52]
-\openout2 = chapters/chapter10_recog.aux
- (./chapters/chapter10_recog.tex
+\openout2 = chapters/chapter10_india.aux
+ (./chapters/chapter10_india.tex
 Chapter 10.
-
-Overfull \hbox (5.94444pt too wide) in paragraph at lines 15--18
-[]\TU/TeXGyrePagellaX(0)/m/n/10.95 When I started par-tic-i-pat-ing in robotics com-pe-ti-tions, I never thought
- []
-
 [53
 
 
@@ -1948,10 +1943,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [57]
-Overfull \hbox (1.86026pt too wide) in paragraph at lines 227--229
-[]\TU/TeXGyrePagellaX(0)/m/n/10.95 If ev-ery com-pe-ti-tion has to fol-low the same struc-ture, would robotics
- []
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1960,6 +1951,10 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [58]
+Overfull \hbox (1.72783pt too wide) in paragraph at lines 264--268
+\TU/TeXGyrePagellaX(0)/m/n/10.95 rules, scor-ing and in-ter-na-tional par-tic-i-pa-tion, we have seen that robotics
+ []
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1976,9 +1971,14 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [60]
-\openout2 = chapters/chapter11_india.aux
- (./chapters/chapter11_india.tex
+\openout2 = chapters/chapter11_recog.aux
+ (./chapters/chapter11_recog.tex
 Chapter 11.
+
+Overfull \hbox (5.94444pt too wide) in paragraph at lines 15--18
+[]\TU/TeXGyrePagellaX(0)/m/n/10.95 When I started par-tic-i-pat-ing in robotics com-pe-ti-tions, I never thought
+ []
+
 [61
 
 
@@ -2017,6 +2017,10 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [65]
+Overfull \hbox (1.86026pt too wide) in paragraph at lines 227--229
+[]\TU/TeXGyrePagellaX(0)/m/n/10.95 If ev-ery com-pe-ti-tion has to fol-low the same struc-ture, would robotics
+ []
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -2025,10 +2029,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [66]
-Overfull \hbox (1.72783pt too wide) in paragraph at lines 264--268
-\TU/TeXGyrePagellaX(0)/m/n/10.95 rules, scor-ing and in-ter-na-tional par-tic-i-pa-tion, we have seen that robotics
- []
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -2048,26 +2048,26 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 
 
-] (./sports.aux (./chapters/foreword.aux) (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_answer.aux) (./chapters/chapter10_recog.aux) (./chapters/chapter11_india.aux))
+] (./sports.aux (./chapters/foreword.aux) (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_answer.aux) (./chapters/chapter10_india.aux) (./chapters/chapter11_recog.aux))
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: 0AE5A38C04F5EA311C1D15D1DBD64598;11852.
+(rerunfilecheck)             Checksum: A78C36632A26BD804583D1A4A729D27C;11852.
 )
 
 Here is how much of LuaTeX's memory you used:
  46612 strings out of 476553
  125236,1977958 words of node,token memory allocated
- 1664 words of node memory still in use:
-   31 hlist, 2 vlist, 14 rule, 1 local_par, 5 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 90 attribute, 99 glue_spec, 90 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:2,2:1051,3:419,4:149,5:593,6:96,7:5460,8:72,9:584,10:14,11:497
+ 1657 words of node memory still in use:
+   31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 90 attribute, 99 glue_spec, 90 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
+   avail lists: 1:2,2:1051,3:419,4:147,5:593,6:96,7:5461,8:72,9:584,10:14,11:497
  67010 multiletter control sequences out of 65536+600000
  179 fonts using 19413567 bytes
  95i,12n,115p,1033b,552s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono9-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (77 pages, 546621 bytes).
+Output written on sports.pdf (77 pages, 546610 bytes).
 
 PDF statistics: 782 PDF objects out of 1000 (max. 8388607)
  651 compressed objects within 7 object streams

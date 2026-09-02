@@ -42,20 +42,20 @@
 \contentsline {section}{\numberline {9.6}Sport, Competition, or Something New?}{49}{section.9.6}%
 \contentsline {section}{\numberline {9.7}Looking Ahead}{50}{section.9.7}%
 \contentsline {section}{\numberline {9.8}And the Answer Is...}{51}{section.9.8}%
-\contentsline {chapter}{\numberline {10}Recognition: An Opportunity or a Challenge?}{53}{chapter.10}%
-\contentsline {section}{\numberline {10.1}What Could Recognition Change?}{54}{section.10.1}%
-\contentsline {section}{\numberline {10.2}Recognition Is Not the Same as Reward}{54}{section.10.2}%
-\contentsline {section}{\numberline {10.3}But Which Robotics?}{55}{section.10.3}%
-\contentsline {section}{\numberline {10.4}Who Makes the Rules?}{56}{section.10.4}%
-\contentsline {section}{\numberline {10.5}Who Will Judge the Competition?}{57}{section.10.5}%
-\contentsline {section}{\numberline {10.6}What Can Snooker Teach Us?}{57}{section.10.6}%
-\contentsline {section}{\numberline {10.7}The Cost of Recognition}{58}{section.10.7}%
-\contentsline {section}{\numberline {10.8}An Opportunity Worth Exploring}{58}{section.10.8}%
-\contentsline {section}{\numberline {10.9}Recognition: The Beginning, Not the End}{59}{section.10.9}%
-\contentsline {chapter}{\numberline {11}Robotics Is Already a Global Competition}{61}{chapter.11}%
-\contentsline {section}{\numberline {11.1}A Competition Without Borders}{61}{section.11.1}%
-\contentsline {section}{\numberline {11.2}Countries Are Taking Notice}{62}{section.11.2}%
-\contentsline {section}{\numberline {11.3}Team India's effort}{63}{section.11.3}%
-\contentsline {section}{\numberline {11.4}Team India 2026}{65}{section.11.4}%
-\contentsline {section}{\numberline {11.5}Five Members, One Team}{66}{section.11.5}%
-\contentsline {section}{\numberline {11.6}A Bigger Question}{67}{section.11.6}%
+\contentsline {chapter}{\numberline {10}Robotics Is Already a Global Competition}{53}{chapter.10}%
+\contentsline {section}{\numberline {10.1}A Competition Without Borders}{53}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Countries Are Taking Notice}{54}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Team India's effort}{55}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Team India 2026}{57}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Five Members, One Team}{58}{section.10.5}%
+\contentsline {section}{\numberline {10.6}A Bigger Question}{59}{section.10.6}%
+\contentsline {chapter}{\numberline {11}Recognition: An Opportunity or a Challenge?}{61}{chapter.11}%
+\contentsline {section}{\numberline {11.1}What Could Recognition Change?}{62}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Recognition Is Not the Same as Reward}{62}{section.11.2}%
+\contentsline {section}{\numberline {11.3}But Which Robotics?}{63}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Who Makes the Rules?}{64}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Who Will Judge the Competition?}{65}{section.11.5}%
+\contentsline {section}{\numberline {11.6}What Can Snooker Teach Us?}{65}{section.11.6}%
+\contentsline {section}{\numberline {11.7}The Cost of Recognition}{66}{section.11.7}%
+\contentsline {section}{\numberline {11.8}An Opportunity Worth Exploring}{66}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Recognition: The Beginning, Not the End}{67}{section.11.9}%
