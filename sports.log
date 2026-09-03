@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  2 SEP 2026 12:12
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  3 SEP 2026 11:40
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1965,7 +1965,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
  (./chapters/chapter11_recog.tex
 Chapter 11.
 
-Overfull \hbox (5.94444pt too wide) in paragraph at lines 15--18
+Overfull \hbox (5.94444pt too wide) in paragraph at lines 16--19
 []\TU/TeXGyrePagellaX(0)/m/n/10.95 When I started par-tic-i-pat-ing in robotics com-pe-ti-tions, I never thought
  []
 
@@ -2007,7 +2007,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [64]
-Overfull \hbox (1.86026pt too wide) in paragraph at lines 245--247
+Overfull \hbox (1.86026pt too wide) in paragraph at lines 237--239
 []\TU/TeXGyrePagellaX(0)/m/n/10.95 If ev-ery com-pe-ti-tion has to fol-low the same struc-ture, would robotics
  []
 
@@ -2026,7 +2026,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[66])
+[66]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -2034,7 +2034,15 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
-[67] (./sports.bbl) [68
+[67])
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+[68] (./sports.bbl) [69
 
 
 
@@ -2044,23 +2052,23 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: FAC2C9E324C854FD987D03BB7E08C703;11931.
+(rerunfilecheck)             Checksum: 5213D356BB774BAB9EB84378EE054517;11807.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46642 strings out of 476553
+ 46643 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1657 words of node memory still in use:
    31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 90 attribute, 99 glue_spec, 90 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:2,2:1051,3:419,4:147,5:593,6:96,7:5461,8:72,9:584,10:14,11:497
+   avail lists: 1:2,2:1051,3:419,4:147,5:595,6:96,7:5461,8:72,9:584,10:14,11:497
  67010 multiletter control sequences out of 65536+600000
  179 fonts using 19413567 bytes
  95i,12n,115p,1033b,552s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono9-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (76 pages, 544521 bytes).
+Output written on sports.pdf (77 pages, 546368 bytes).
 
-PDF statistics: 810 PDF objects out of 1000 (max. 8388607)
- 680 compressed objects within 7 object streams
- 183 named destinations out of 1000 (max. 131072)
+PDF statistics: 814 PDF objects out of 1000 (max. 8388607)
+ 683 compressed objects within 7 object streams
+ 184 named destinations out of 1000 (max. 131072)
  744 words of extra memory for PDF output out of 10000 (max. 100000000)
 
