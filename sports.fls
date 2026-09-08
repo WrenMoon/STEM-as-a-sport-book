@@ -326,6 +326,8 @@ OUTPUT sports.out
 INPUT /home/aparna/.texlive2023/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc
 INPUT /home/aparna/.texlive2023/texmf-var/luatex-cache/generic/fonts/otl/notocoloremoji.luc
 INPUT /home/aparna/.texlive2023/texmf-var/luatex-cache/generic/fonts/hb/842725c07f3a8f803413885dc37dec4f973c4f63cdb7a6c40146d0fbbdf8ccd1.luc
+INPUT ./cover.png
+INPUT ./cover.png
 INPUT /var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map
 INPUT ./chapters/copy_right.tex
 INPUT /home/aparna/.texlive2023/texmf-var/luatex-cache/generic/fonts/otl/lmmono9-regular.luc

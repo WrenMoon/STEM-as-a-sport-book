@@ -48,9 +48,23 @@
 
 \begin{document}
 
+\AddToShipoutPictureBG*{%
+    \AtPageLowerLeft{%
+        \includegraphics[
+            width=\paperwidth,
+            height=\paperheight
+        ]{cover.png}%
+    }%
+}
+
+\null
+\clearpage
+
+\ClearShipoutPictureBG
+
+
 \begin{titlepage}
 
-```
 \thispagestyle{empty}
 
 \centering
@@ -92,19 +106,10 @@ Grade 11\\[0.3em]
 \vfill
 
 
-
-
 \clearpage
 
 
 \end{titlepage}
-
-\clearpage
-
-\clearpage
-
-\clearpage
-
 
 
 \input{chapters/copy_right}

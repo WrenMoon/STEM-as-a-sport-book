@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  3 SEP 2026 11:40
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  8 SEP 2026 15:21
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1327,10 +1327,27 @@ Package fontspec Info: Font family 'NotoColorEmoji(0)' created for font 'Noto
 (fontspec)             <->"NotoColorEmoji:mode=harf;script=DFLT;language=dflt;"
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
- [1
 
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] (./chapters/copy_right.tex
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 13.59999pt, for example:
+(fancyhdr)                \setlength{\headheight}{13.59999pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
+
+<cover.png, id=288, 432.72223pt x 648.1856pt>
+File: cover.png Graphic file (type png)
+<use cover.png>
+Package luatex.def Info: cover.png  used on input line 61.
+(luatex.def)             Requested size: 433.61916pt x 614.34859pt.
+[1
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}<./cover.png>] [2
+
+
+]
+warning  (pdf backend): ignoring duplicate destination with the name 'page.1'
+[1] (./chapters/copy_right.tex
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
@@ -1361,10 +1378,9 @@ Underfull \hbox (badness 10000) in paragraph at lines 23--31
 
  []
 
+
+warning  (pdf backend): ignoring duplicate destination with the name 'page.2'
 [2
-
-
-
 
 
 ]) (./sports.toc [3
@@ -1428,18 +1444,18 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 warning  (pdf backend): ignoring duplicate destination with the name 'page.2'
 [2]
-<./pics/ch1_question.png, id=400, 846.16125pt x 879.285pt>
+<./pics/ch1_question.png, id=408, 846.16125pt x 879.285pt>
 File: ./pics/ch1_question.png Graphic file (type png)
 <use ./pics/ch1_question.png>
-Package luatex.def Info: ./pics/ch1_question.png  used on input line 80.
+Package luatex.def Info: ./pics/ch1_question.png  used on input line 95.
 (luatex.def)             Requested size: 162.89862pt x 169.26624pt.
 
-Overfull \hbox (3.32767pt too wide) in paragraph at lines 80--83
+Overfull \hbox (3.32767pt too wide) in paragraph at lines 95--98
  [][] 
  []
 
 
-Underfull \hbox (badness 1082) in paragraph at lines 96--100
+Underfull \hbox (badness 1082) in paragraph at lines 111--115
 \TU/TeXGyrePagellaX(0)/m/n/10.95 pro-gram-ming, and en-gi-neer-ing.
  []
 
@@ -2056,19 +2072,19 @@ Package rerunfilecheck Info: File `sports.out' has not changed.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46643 strings out of 476553
+ 46654 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1657 words of node memory still in use:
    31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 90 attribute, 99 glue_spec, 90 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:2,2:1051,3:419,4:147,5:595,6:96,7:5461,8:72,9:584,10:14,11:497
- 67010 multiletter control sequences out of 65536+600000
- 179 fonts using 19413567 bytes
- 95i,12n,115p,1033b,552s stack positions out of 10000i,1000n,20000p,200000b,200000s
+   avail lists: 1:1,2:1051,3:419,4:147,5:595,6:96,7:5461,8:72,9:584,10:14,11:497
+ 67019 multiletter control sequences out of 65536+600000
+ 180 fonts using 19646375 bytes
+ 95i,12n,115p,1033b,554s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono9-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (77 pages, 546368 bytes).
+Output written on sports.pdf (79 pages, 2302092 bytes).
 
-PDF statistics: 814 PDF objects out of 1000 (max. 8388607)
- 683 compressed objects within 7 object streams
+PDF statistics: 821 PDF objects out of 1000 (max. 8388607)
+ 687 compressed objects within 7 object streams
  184 named destinations out of 1000 (max. 131072)
  744 words of extra memory for PDF output out of 10000 (max. 100000000)
 
