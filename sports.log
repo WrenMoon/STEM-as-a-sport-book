@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  8 SEP 2026 15:35
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  9 SEP 2026 17:29
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1553,13 +1553,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [12]
-Overfull \hbox (0.76254pt too wide) in paragraph at lines 127--133
+Overfull \hbox (0.76254pt too wide) in paragraph at lines 125--131
 \TU/TeXGyrePagellaX(0)/m/n/10.95 mod-i-fied, and some-times dis-carded be-fore they are ever built. Through-
  []
-
-
-Underfull \vbox (badness 1048) has occurred while \output is active []
-
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1577,9 +1573,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [14]
-Underfull \vbox (badness 2662) has occurred while \output is active []
-
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1588,6 +1581,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [15]
+Underfull \vbox (badness 1521) has occurred while \output is active []
+
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -1596,7 +1592,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [16]
-Underfull \vbox (badness 2970) has occurred while \output is active []
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
@@ -1999,6 +1995,10 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [61]
+Overfull \hbox (16.6348pt too wide) in paragraph at lines 106--109
+[]\TU/TeXGyrePagellaX(0)/m/n/10.95 Com-pe-ti-tions such as \TU/TeXGyrePagellaX(0)/m/it/10.95 FIRST$[][]$ \TU/TeXGyrePagellaX(0)/m/n/10.95 Tech Chal-lenge, World Robot Olympiad$[][]$,
+ []
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 13.59999pt, for example:
@@ -2023,7 +2023,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-1.59999pt}.
 
 [64]
-Overfull \hbox (1.86026pt too wide) in paragraph at lines 237--239
+Overfull \hbox (1.86026pt too wide) in paragraph at lines 238--240
 []\TU/TeXGyrePagellaX(0)/m/n/10.95 If ev-ery com-pe-ti-tion has to fol-low the same struc-ture, would robotics
  []
 
@@ -2068,20 +2068,20 @@ LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: 5213D356BB774BAB9EB84378EE054517;11807.
+(rerunfilecheck)             Checksum: 5D3BE650430FA7698A6D0ED9F7E8D00A;11817.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46654 strings out of 476553
+ 46666 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1657 words of node memory still in use:
    31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 90 attribute, 99 glue_spec, 90 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:1,2:1051,3:419,4:147,5:595,6:96,7:5461,8:72,9:584,10:14,11:458
- 67019 multiletter control sequences out of 65536+600000
- 180 fonts using 19646375 bytes
+   avail lists: 1:1,2:1051,3:419,4:147,5:585,6:96,7:5500,8:72,9:584,10:14,11:458
+ 67031 multiletter control sequences out of 65536+600000
+ 181 fonts using 19883983 bytes
  95i,12n,115p,1033b,554s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono9-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (79 pages, 2301726 bytes).
+Output written on sports.pdf (79 pages, 2301702 bytes).
 
 PDF statistics: 821 PDF objects out of 1000 (max. 8388607)
  687 compressed objects within 7 object streams
