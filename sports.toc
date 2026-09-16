@@ -33,29 +33,30 @@
 \contentsline {section}{\numberline {8.1}When Judges Decide}{42}{section.8.1}%
 \contentsline {section}{\numberline {8.2}Breaking the Usual Idea of Sport}{43}{section.8.2}%
 \contentsline {section}{\numberline {8.3}A New Game Every Year}{44}{section.8.3}%
-\contentsline {chapter}{\numberline {9}And the Answer Is...}{46}{chapter.9}%
-\contentsline {section}{\numberline {9.1}Putting the Arguments Together}{46}{section.9.1}%
-\contentsline {section}{\numberline {9.2}Sportsmanship: More Than Winning}{47}{section.9.2}%
-\contentsline {section}{\numberline {9.3}The Psychology of Competition}{48}{section.9.3}%
-\contentsline {section}{\numberline {9.4}Mental Well-being in Competitive Environments}{48}{section.9.4}%
-\contentsline {section}{\numberline {9.5}Is It a Sport to Watch?}{49}{section.9.5}%
-\contentsline {section}{\numberline {9.6}Sport, Competition, or Something New?}{49}{section.9.6}%
-\contentsline {section}{\numberline {9.7}Looking Ahead}{50}{section.9.7}%
-\contentsline {section}{\numberline {9.8}And the Answer Is...}{51}{section.9.8}%
-\contentsline {chapter}{\numberline {10}Robotics Is Already a Global Competition}{53}{chapter.10}%
-\contentsline {section}{\numberline {10.1}A Competition Without Borders}{53}{section.10.1}%
-\contentsline {section}{\numberline {10.2}Countries Are Taking Notice}{54}{section.10.2}%
-\contentsline {section}{\numberline {10.3}Team India Enters the Arena}{55}{section.10.3}%
-\contentsline {section}{\numberline {10.4}Team India 2026}{57}{section.10.4}%
-\contentsline {section}{\numberline {10.5}Five Members, One Team}{58}{section.10.5}%
-\contentsline {section}{\numberline {10.6}More Than a Competition}{58}{section.10.6}%
-\contentsline {chapter}{\numberline {11}Recognition: An Opportunity or a Challenge?}{60}{chapter.11}%
-\contentsline {section}{\numberline {11.1}What Could Recognition Change?}{61}{section.11.1}%
-\contentsline {section}{\numberline {11.2}Recognition Is Not the Same as Reward}{61}{section.11.2}%
-\contentsline {section}{\numberline {11.3}But Which Robotics?}{62}{section.11.3}%
-\contentsline {section}{\numberline {11.4}Who Makes the Rules?}{63}{section.11.4}%
-\contentsline {section}{\numberline {11.5}Who Will Judge the Competition?}{64}{section.11.5}%
-\contentsline {section}{\numberline {11.6}The Cost of Recognition}{64}{section.11.6}%
-\contentsline {section}{\numberline {11.7}What Can Snooker Teach Us?}{65}{section.11.7}%
-\contentsline {section}{\numberline {11.8}An Opportunity Worth Exploring}{66}{section.11.8}%
-\contentsline {section}{\numberline {11.9}So, What's Next?}{67}{section.11.9}%
+\contentsline {chapter}{\numberline {9}Robotics Is Already a Global Competition}{46}{chapter.9}%
+\contentsline {section}{\numberline {9.1}A Competition Without Borders}{46}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Countries Are Taking Notice}{47}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Team India Enters the Arena}{48}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Team India 2026}{50}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Five Members, One Team}{51}{section.9.5}%
+\contentsline {section}{\numberline {9.6}More Than a Competition}{51}{section.9.6}%
+\contentsline {chapter}{\numberline {10}Recognition: An Opportunity or a Challenge?}{53}{chapter.10}%
+\contentsline {section}{\numberline {10.1}What Could Recognition Change?}{54}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Recognition Is Not the Same as Reward}{54}{section.10.2}%
+\contentsline {section}{\numberline {10.3}But Which Robotics?}{55}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Who Makes the Rules?}{56}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Who Will Judge the Competition?}{57}{section.10.5}%
+\contentsline {section}{\numberline {10.6}The Cost of Recognition}{57}{section.10.6}%
+\contentsline {section}{\numberline {10.7}What Can Snooker Teach Us?}{58}{section.10.7}%
+\contentsline {section}{\numberline {10.8}An Opportunity Worth Exploring}{59}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Looking Ahead}{60}{section.10.9}%
+\contentsline {chapter}{\numberline {11}And the Answer Is...}{61}{chapter.11}%
+\contentsline {section}{\numberline {11.1}An Inclusive Competition}{61}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Putting the Arguments Together}{62}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Sportsmanship: More Than Winning}{63}{section.11.3}%
+\contentsline {section}{\numberline {11.4}The Psychology of Competition}{64}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Mental Well-being in Competitive Environments}{64}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Is It a Sport to Watch?}{65}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Sport, Competition, or Something New?}{65}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Looking Ahead}{66}{section.11.8}%
+\contentsline {section}{\numberline {11.9}And the Answer Is...}{67}{section.11.9}%
