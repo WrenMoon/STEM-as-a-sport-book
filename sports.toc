@@ -1,5 +1,4 @@
 \contentsline {chapter}{Preface}{6}{chapter*.1}%
-\contentsline {chapter}{Foreword}{8}{chapter*.2}%
 \contentsline {chapter}{\numberline {1}Introduction: The Question That Started It All}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Can a Robotics Competition Be Considered a Sport?}{2}{section.1.1}%
 \contentsline {chapter}{\numberline {2}What Is a Sport?}{5}{chapter.2}%
@@ -50,13 +49,12 @@
 \contentsline {section}{\numberline {10.7}What Can Snooker Teach Us?}{58}{section.10.7}%
 \contentsline {section}{\numberline {10.8}An Opportunity Worth Exploring}{59}{section.10.8}%
 \contentsline {section}{\numberline {10.9}Looking Ahead}{60}{section.10.9}%
-\contentsline {chapter}{\numberline {11}And the Answer Is...}{61}{chapter.11}%
-\contentsline {section}{\numberline {11.1}An Inclusive Competition}{61}{section.11.1}%
-\contentsline {section}{\numberline {11.2}Putting the Arguments Together}{62}{section.11.2}%
-\contentsline {section}{\numberline {11.3}Sportsmanship: More Than Winning}{63}{section.11.3}%
-\contentsline {section}{\numberline {11.4}The Psychology of Competition}{64}{section.11.4}%
-\contentsline {section}{\numberline {11.5}Mental Well-being in Competitive Environments}{64}{section.11.5}%
-\contentsline {section}{\numberline {11.6}Is It a Sport to Watch?}{65}{section.11.6}%
-\contentsline {section}{\numberline {11.7}Sport, Competition, or Something New?}{65}{section.11.7}%
-\contentsline {section}{\numberline {11.8}Looking Ahead}{66}{section.11.8}%
-\contentsline {section}{\numberline {11.9}And the Answer Is...}{67}{section.11.9}%
+\contentsline {chapter}{\numberline {11}How Long Will It Remain as a Question?}{61}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Putting the Arguments Together}{61}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Sportsmanship: More Than Winning}{62}{section.11.2}%
+\contentsline {section}{\numberline {11.3}The Psychology of Competition}{63}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Mental Well-being in Competitive Environments}{63}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Is It a Sport to Watch?}{64}{section.11.5}%
+\contentsline {section}{\numberline {11.6}What is Unique About Robotics?}{64}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Looking Ahead}{66}{section.11.7}%
+\contentsline {chapter}{\numberline {12}Acknowledgements}{68}{chapter.12}%

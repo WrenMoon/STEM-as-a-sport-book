@@ -310,6 +310,7 @@ INPUT ./chapters/chapter8_rules.aux
 INPUT ./chapters/chapter9_india.aux
 INPUT ./chapters/chapter10_recog.aux
 INPUT ./chapters/chapter11_bring.aux
+INPUT ./chapters/acknowledgements.aux
 OUTPUT sports.aux
 INPUT /usr/share/texlive/texmf-dist/tex/latex/newpx/omlnpxmi.fd
 INPUT /usr/share/texlive/texmf-dist/tex/latex/base/ts1cmr.fd
@@ -545,6 +546,8 @@ OUTPUT chapters/chapter10_recog.aux
 INPUT ./chapters/chapter10_recog.tex
 OUTPUT chapters/chapter11_bring.aux
 INPUT ./chapters/chapter11_bring.tex
+OUTPUT chapters/acknowledgements.aux
+INPUT ./chapters/acknowledgements.tex
 INPUT ./sports.bbl
 INPUT /home/aparna/.texlive2023/texmf-var/luatex-cache/generic/fonts/otl/lmmono10-regular.luc
 INPUT ./sports.aux
@@ -560,4 +563,5 @@ INPUT ./chapters/chapter8_rules.aux
 INPUT ./chapters/chapter9_india.aux
 INPUT ./chapters/chapter10_recog.aux
 INPUT ./chapters/chapter11_bring.aux
+INPUT ./chapters/acknowledgements.aux
 INPUT ./sports.out
