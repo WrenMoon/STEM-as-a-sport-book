@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  17 SEP 2026 16:52
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  17 SEP 2026 17:02
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1517,24 +1517,21 @@ Package luatex.def Info: ./pics/ch3_gamepad2.png  used on input line 200.
  [15<./pics/ch3_gamepad1.jpg><./pics/ch3_gamepad2.png>] [16]
 Underfull \vbox (badness 2970) has occurred while \output is active []
 
- [17]
-<./pics/ch3_card.png, id=507, 2006.49625pt x 1389.19pt>
+ [17] [18]
+<./pics/ch3_card.png, id=512, 2006.49625pt x 1389.19pt>
 File: ./pics/ch3_card.png Graphic file (type png)
 <use ./pics/ch3_card.png>
-Package luatex.def Info: ./pics/ch3_card.png  used on input line 339.
+Package luatex.def Info: ./pics/ch3_card.png  used on input line 373.
 (luatex.def)             Requested size: 162.89862pt x 112.76965pt.
 
-Overfull \hbox (3.32767pt too wide) in paragraph at lines 339--342
+Overfull \hbox (3.32767pt too wide) in paragraph at lines 373--376
  [][] 
  []
 
+)
+Underfull \vbox (badness 2970) has occurred while \output is active []
 
-Underfull \vbox (badness 1048) has occurred while \output is active []
-
- [18<./pics/ch3_card.png>])
-Underfull \vbox (badness 1521) has occurred while \output is active []
-
- [19] [20]
+ [19<./pics/ch3_card.png>] [20]
 \openout2 = chapters/chapter4_human.aux
  (./chapters/chapter4_human.tex
 Chapter 4.
@@ -1678,16 +1675,16 @@ Package rerunfilecheck Info: File `sports.out' has not changed.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46798 strings out of 476553
+ 46799 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1657 words of node memory still in use:
    31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 90 attribute, 99 glue_spec, 90 attribute_list, 3 write, 24 pdf_literal, 7 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:1,2:1053,3:411,4:150,5:630,6:97,7:5356,8:72,9:583,10:21,11:458
- 67128 multiletter control sequences out of 65536+600000
+   avail lists: 1:1,2:1053,3:411,4:150,5:630,6:98,7:5356,8:72,9:583,10:21,11:458
+ 67129 multiletter control sequences out of 65536+600000
  183 fonts using 20359519 bytes
  95i,12n,115p,1033b,544s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono9-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (80 pages, 9074682 bytes).
+Output written on sports.pdf (80 pages, 9075100 bytes).
 
 PDF statistics: 828 PDF objects out of 1000 (max. 8388607)
  687 compressed objects within 7 object streams
