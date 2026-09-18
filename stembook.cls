@@ -8,9 +8,9 @@
 
 % Page Layout
 \RequirePackage[a4paper,top=1in,bottom=1in,left=1.2in,right=1.2in]{geometry}
-\geometry{paperwidth=8.27in, paperheight=11.69in, top=2.145 in, bottom=2.145in, left=2.035in, right=1.635in}
+% \geometry{paperwidth=8.27in, paperheight=11.69in, top=2.145 in, bottom=2.145in, left=2.035in, right=1.635in}
 
-\geometry{paperwidth=6in, paperheight=8.5in, top=0.55 in, bottom=0.55in, left=1in, right=0.4in}
+\geometry{paperwidth=140mm, paperheight=210mm, top=20mm, bottom=20mm, left=9mm, right=9mm}
 
 % Font and Typography
 
