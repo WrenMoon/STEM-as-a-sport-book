@@ -10,7 +10,7 @@
 \RequirePackage[a4paper,top=1in,bottom=1in,left=1.2in,right=1.2in]{geometry}
 % \geometry{paperwidth=8.27in, paperheight=11.69in, top=2.145 in, bottom=2.145in, left=2.035in, right=1.635in}
 
-\geometry{paperwidth=140mm, paperheight=210mm, top=20mm, bottom=20mm, left=9mm, right=9mm}
+\geometry{paperwidth=140mm, paperheight=210mm, top=9mm, bottom=9mm, left=9mm, right=9mm}
 
 % Font and Typography
 
