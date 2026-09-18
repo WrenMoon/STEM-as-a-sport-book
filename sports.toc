@@ -15,7 +15,7 @@
 \contentsline {chapter}{\numberline {4}The Human Behind the Machine}{21}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Looking Beyond the Robot}{22}{section.4.1}%
 \contentsline {section}{\numberline {4.2}The Robot Is Only a Tool}{23}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Many Roles, One Team}{23}{section.4.3}%
+\contentsline {section}{\numberline {4.3}Many Roles, One Team}{24}{section.4.3}%
 \contentsline {section}{\numberline {4.4}It Is Ultimately About People}{25}{section.4.4}%
 \contentsline {chapter}{\numberline {5}Training, Discipline, and Preparation}{27}{chapter.5}%
 \contentsline {section}{\numberline {5.1}Preparation Begins on Day One}{28}{section.5.1}%
