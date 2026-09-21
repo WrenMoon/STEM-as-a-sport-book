@@ -43,8 +43,8 @@
   right=9mm,
   includehead,
   includefoot,
-  headheight=6pt,
-  headsep=8mm,
+  headheight=0mm,
+  headsep=10mm,
   footskip=8mm
 }
 
