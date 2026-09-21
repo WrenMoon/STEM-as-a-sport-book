@@ -1,61 +1,61 @@
-\contentsline {chapter}{Preface}{6}{chapter*.1}%
-\contentsline {chapter}{Foreword}{8}{chapter*.2}%
+\contentsline {chapter}{Preface}{7}{chapter*.1}%
+\contentsline {chapter}{Foreword}{10}{chapter*.2}%
 \contentsline {chapter}{\numberline {1}Introduction: The Question That Started It All}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Can a Robotics Competition Be Considered a Sport?}{2}{section.1.1}%
-\contentsline {chapter}{\numberline {2}What Is a Sport?}{5}{chapter.2}%
-\contentsline {section}{\numberline {2.1}How Has Sport Been Defined?}{6}{section.2.1}%
-\contentsline {chapter}{\numberline {3}Inside Robotics Competitions}{10}{chapter.3}%
-\contentsline {section}{\numberline {3.1}What Really Happens at a Robotics Competition?}{10}{section.3.1}%
-\contentsline {section}{\numberline {3.2}The Game Is Announced}{11}{section.3.2}%
-\contentsline {section}{\numberline {3.3}From Rules to Robot}{11}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Building the Robot}{13}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Practice and Performance}{14}{section.3.5}%
-\contentsline {section}{\numberline {3.6}Competition Day}{16}{section.3.6}%
-\contentsline {section}{\numberline {3.7}Inside a Match}{18}{section.3.7}%
-\contentsline {chapter}{\numberline {4}Humans Behind the Machine}{21}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Looking Beyond the Robot}{22}{section.4.1}%
-\contentsline {section}{\numberline {4.2}The Robot Is Only a Tool}{23}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Many Roles, One Team}{24}{section.4.3}%
-\contentsline {section}{\numberline {4.4}It Is Ultimately About People}{25}{section.4.4}%
-\contentsline {chapter}{\numberline {5}Training, Discipline, and Preparation}{27}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Preparation Begins on Day One}{28}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Practice Makes Performance}{29}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Discipline Beyond the Competition}{30}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Continuous Improvement}{31}{section.5.4}%
-\contentsline {section}{\numberline {5.5}Looking Ahead}{33}{section.5.5}%
-\contentsline {chapter}{\numberline {6}Shared Skills: Sports and Robotics Competitions}{35}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Teamwork}{36}{section.6.1}%
-\contentsline {section}{\numberline {6.2}More Than Just Teamwork}{37}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Winning, Losing, and Learning}{38}{section.6.3}%
-\contentsline {chapter}{\numberline {7}Esports: Competition Beyond the Physical Field}{40}{chapter.7}%
-\contentsline {section}{\numberline {7.1}A Closer Look at Esports}{41}{section.7.1}%
-\contentsline {chapter}{\numberline {8}Who Decides Who Wins?}{43}{chapter.8}%
-\contentsline {section}{\numberline {8.1}When Judges Decide}{43}{section.8.1}%
-\contentsline {section}{\numberline {8.2}Breaking the Usual Idea of Sport}{44}{section.8.2}%
-\contentsline {section}{\numberline {8.3}A New Game Every Year}{45}{section.8.3}%
-\contentsline {chapter}{\numberline {9}Robotics Is Already a Global Competition}{47}{chapter.9}%
-\contentsline {section}{\numberline {9.1}A Competition Without Borders}{47}{section.9.1}%
-\contentsline {section}{\numberline {9.2}Countries Are Taking Notice}{48}{section.9.2}%
-\contentsline {section}{\numberline {9.3}Team India Enters the Arena}{49}{section.9.3}%
-\contentsline {section}{\numberline {9.4}Team India 2026}{51}{section.9.4}%
-\contentsline {section}{\numberline {9.5}Five Members, One Team}{52}{section.9.5}%
-\contentsline {section}{\numberline {9.6}More Than a Competition}{52}{section.9.6}%
-\contentsline {chapter}{\numberline {10}Recognition: An Opportunity or a Challenge?}{54}{chapter.10}%
-\contentsline {section}{\numberline {10.1}What Could Recognition Change?}{54}{section.10.1}%
-\contentsline {section}{\numberline {10.2}Recognition Is Not the Same as Reward}{55}{section.10.2}%
-\contentsline {section}{\numberline {10.3}But Which Robotics?}{56}{section.10.3}%
-\contentsline {section}{\numberline {10.4}Who Makes the Rules?}{57}{section.10.4}%
-\contentsline {section}{\numberline {10.5}Who Will Judge the Competition?}{58}{section.10.5}%
-\contentsline {section}{\numberline {10.6}The Cost of Recognition}{58}{section.10.6}%
-\contentsline {section}{\numberline {10.7}What Can Snooker Teach Us?}{59}{section.10.7}%
-\contentsline {section}{\numberline {10.8}An Opportunity Worth Exploring}{60}{section.10.8}%
-\contentsline {section}{\numberline {10.9}Looking Ahead}{61}{section.10.9}%
-\contentsline {chapter}{\numberline {11}How Long Will It Remain as a Question?}{62}{chapter.11}%
-\contentsline {section}{\numberline {11.1}Putting the Arguments Together}{62}{section.11.1}%
-\contentsline {section}{\numberline {11.2}Sportsmanship: More Than Winning}{63}{section.11.2}%
-\contentsline {section}{\numberline {11.3}The Psychology of Competition}{64}{section.11.3}%
-\contentsline {section}{\numberline {11.4}Mental Well-being in Competitive Environments}{64}{section.11.4}%
-\contentsline {section}{\numberline {11.5}Is It a Sport to Watch?}{65}{section.11.5}%
-\contentsline {section}{\numberline {11.6}What is Unique About Robotics?}{65}{section.11.6}%
-\contentsline {section}{\numberline {11.7}Looking Ahead}{67}{section.11.7}%
-\contentsline {chapter}{\numberline {12}Acknowledgements}{69}{chapter.12}%
+\contentsline {chapter}{\numberline {2}What Is a Sport?}{6}{chapter.2}%
+\contentsline {section}{\numberline {2.1}How Has Sport Been Defined?}{7}{section.2.1}%
+\contentsline {chapter}{\numberline {3}Inside Robotics Competitions}{12}{chapter.3}%
+\contentsline {section}{\numberline {3.1}What Really Happens at a Robotics Competition?}{13}{section.3.1}%
+\contentsline {section}{\numberline {3.2}The Game Is Announced}{13}{section.3.2}%
+\contentsline {section}{\numberline {3.3}From Rules to Robot}{14}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Building the Robot}{15}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Practice and Performance}{17}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Competition Day}{19}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Inside a Match}{22}{section.3.7}%
+\contentsline {chapter}{\numberline {4}Humans Behind the Machine}{25}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Looking Beyond the Robot}{26}{section.4.1}%
+\contentsline {section}{\numberline {4.2}The Robot Is Only a Tool}{28}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Many Roles, One Team}{28}{section.4.3}%
+\contentsline {section}{\numberline {4.4}It Is Ultimately About People}{30}{section.4.4}%
+\contentsline {chapter}{\numberline {5}Training, Discipline, and Preparation}{32}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Preparation Begins on Day One}{33}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Practice Makes Performance}{35}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Discipline Beyond the Competition}{36}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Continuous Improvement}{37}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Looking Ahead}{40}{section.5.5}%
+\contentsline {chapter}{\numberline {6}Shared Skills: Sports and Robotics Competitions}{42}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Teamwork}{43}{section.6.1}%
+\contentsline {section}{\numberline {6.2}More Than Just Teamwork}{44}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Winning, Losing, and Learning}{45}{section.6.3}%
+\contentsline {chapter}{\numberline {7}Esports: Competition Beyond the Physical Field}{48}{chapter.7}%
+\contentsline {section}{\numberline {7.1}A Closer Look at Esports}{49}{section.7.1}%
+\contentsline {chapter}{\numberline {8}Who Decides Who Wins?}{52}{chapter.8}%
+\contentsline {section}{\numberline {8.1}When Judges Decide}{52}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Breaking the Usual Idea of Sport}{53}{section.8.2}%
+\contentsline {section}{\numberline {8.3}A New Game Every Year}{54}{section.8.3}%
+\contentsline {chapter}{\numberline {9}Robotics Is Already a Global Competition}{56}{chapter.9}%
+\contentsline {section}{\numberline {9.1}A Competition Without Borders}{56}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Countries Are Taking Notice}{57}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Team India Enters the Arena}{58}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Team India 2026}{61}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Five Members, One Team}{62}{section.9.5}%
+\contentsline {section}{\numberline {9.6}More Than a Competition}{63}{section.9.6}%
+\contentsline {chapter}{\numberline {10}Recognition: An Opportunity or a Challenge?}{65}{chapter.10}%
+\contentsline {section}{\numberline {10.1}What Could Recognition Change?}{66}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Recognition Is Not the Same as Reward}{67}{section.10.2}%
+\contentsline {section}{\numberline {10.3}But Which Robotics?}{68}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Who Makes the Rules?}{69}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Who Will Judge the Competition?}{70}{section.10.5}%
+\contentsline {section}{\numberline {10.6}The Cost of Recognition}{71}{section.10.6}%
+\contentsline {section}{\numberline {10.7}What Can Snooker Teach Us?}{72}{section.10.7}%
+\contentsline {section}{\numberline {10.8}An Opportunity Worth Exploring}{72}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Looking Ahead}{73}{section.10.9}%
+\contentsline {chapter}{\numberline {11}How Long Will It Remain as a Question?}{75}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Putting the Arguments Together}{75}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Sportsmanship: More Than Winning}{76}{section.11.2}%
+\contentsline {section}{\numberline {11.3}The Psychology of Competition}{77}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Mental Well-being in Competitive Environments}{78}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Is It a Sport to Watch?}{79}{section.11.5}%
+\contentsline {section}{\numberline {11.6}What is Unique About Robotics?}{79}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Looking Ahead}{81}{section.11.7}%
+\contentsline {chapter}{\numberline {12}Acknowledgements}{83}{chapter.12}%
