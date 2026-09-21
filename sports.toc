@@ -12,7 +12,7 @@
 \contentsline {section}{\numberline {3.5}Practice and Performance}{14}{section.3.5}%
 \contentsline {section}{\numberline {3.6}Competition Day}{16}{section.3.6}%
 \contentsline {section}{\numberline {3.7}Inside a Match}{18}{section.3.7}%
-\contentsline {chapter}{\numberline {4}The Human Behind the Machine}{21}{chapter.4}%
+\contentsline {chapter}{\numberline {4}Humans Behind the Machine}{21}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Looking Beyond the Robot}{22}{section.4.1}%
 \contentsline {section}{\numberline {4.2}The Robot Is Only a Tool}{23}{section.4.2}%
 \contentsline {section}{\numberline {4.3}Many Roles, One Team}{24}{section.4.3}%

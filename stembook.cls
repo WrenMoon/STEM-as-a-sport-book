@@ -66,14 +66,17 @@
 \fancyhead[L]{\bfseries\leftmark}
 \fancyfoot[C]{\fontsize{10}{12}\selectfont\thepage}
 \setlength{\footskip}{10mm}
+%\setlength{\headheight}{4mm}
+%\setlength{\headsep}{3mm}
 
 % Define the plain page style as well
 \fancypagestyle{plain}{
     \fancyhf{}
     \fancyfoot[C]{\fontsize{9}{11}\selectfont\thepage}
 }
-
-\setlength{\footskip}{10mm}
+\setlength{\headheight}{2mm}
+%\setlength{\headsep}{3mm}
+%\setlength{\footskip}{10mm}
 
 % Hyperlinks & Colors
 \RequirePackage[colorlinks=true, linkcolor=blue, citecolor=blue, urlcolor=blue]{hyperref}
