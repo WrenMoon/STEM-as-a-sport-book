@@ -1,5 +1,5 @@
-\contentsline {chapter}{Preface}{7}{chapter*.1}%
-\contentsline {chapter}{Foreword}{10}{chapter*.2}%
+\contentsline {chapter}{Preface}{6}{chapter*.1}%
+\contentsline {chapter}{Foreword}{8}{chapter*.2}%
 \contentsline {chapter}{\numberline {1}Introduction: The Question That Started It All}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Can a Robotics Competition Be Considered a Sport?}{2}{section.1.1}%
 \contentsline {chapter}{\numberline {2}What Is a Sport?}{6}{chapter.2}%
@@ -26,7 +26,7 @@
 \contentsline {chapter}{\numberline {6}Shared Skills: Sports and Robotics Competitions}{42}{chapter.6}%
 \contentsline {section}{\numberline {6.1}Teamwork}{43}{section.6.1}%
 \contentsline {section}{\numberline {6.2}More Than Just Teamwork}{44}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Winning, Losing, and Learning}{45}{section.6.3}%
+\contentsline {section}{\numberline {6.3}Winning, Losing, and Learning}{46}{section.6.3}%
 \contentsline {chapter}{\numberline {7}Esports: Competition Beyond the Physical Field}{48}{chapter.7}%
 \contentsline {section}{\numberline {7.1}A Closer Look at Esports}{49}{section.7.1}%
 \contentsline {chapter}{\numberline {8}Who Decides Who Wins?}{52}{chapter.8}%

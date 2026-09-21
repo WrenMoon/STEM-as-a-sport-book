@@ -1,18 +1,14 @@
 \documentclass[12pt,openany]{stembook}
 \usepackage{lipsum}
 \usepackage{graphicx}
-\usepackage{hyperref}
 \hypersetup{breaklinks=true} % Enable line breaks in links
 \usepackage{xurl} % Improves URL breaking
 \usepackage{etoolbox} % For fine-tuning URL handling
-\usepackage{geometry}
-\usepackage{xcolor}
 \usepackage{natbib}
 \usepackage{multirow}
 \usepackage[table,xcdraw]{xcolor}
 \usepackage{array}
 \usepackage{makecell}
-\usepackage{fancyhdr}
 \usepackage{emptypage}
 \usepackage{wrapfig}
 \usepackage{floatflt}
@@ -23,16 +19,12 @@
 \usetikzlibrary{shapes.geometric, arrows}
 \usepackage[most]{tcolorbox}
 \usepackage{multicol}
-\usepackage{makecell}
-\usepackage[font=footnotesize, labelfont=bf, textfont=it]{caption} % Add this in the preamble
-\usepackage{tocloft} % For customizing the Table of Contents
-\usepackage{colortbl}
+\usepackage[font=footnotesize, labelfont=bf, textfont=it]{caption}
+\usepackage{tocloft}
 \usepackage{eso-pic}
 \usepackage{makeidx}
 \usepackage{fontspec}
 \usepackage{soul}
-\usepackage{titlesec}
-\usepackage[most]{tcolorbox} % in the preamble
 \usepackage{emoji}
 \usepackage{csquotes}
 \usepackage{subcaption}
@@ -41,9 +33,6 @@
 
 
 \makeindex
-
-% Geometry for 6" x 9" book
-%\geometry{paperwidth=6in, paperheight=9in, top=0.8in, bottom=0.8in, left=0.8in, right=0.4in}
 
 
 \begin{document}
@@ -84,7 +73,7 @@
 
 {\textcolor{green!50!black}{\rule{5cm}{1pt}}\par}
 
-\vspace{2.5cm}
+\vspace{1cm}
 
 {\large
 \textcolor{gray!100}{\textbf{by}}\par}
@@ -144,6 +133,7 @@ Grade 11\\[0.3em]
 \input{chapters/foreword}
 
 
+\pagestyle{fancy}
 \mainmatter
 
 \include{chapters/chapter1_intro}
@@ -165,4 +155,3 @@ Grade 11\\[0.3em]
 \clearpage
 
 \end{document}
-
