@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  22 SEP 2026 13:00
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  22 SEP 2026 16:29
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -2452,7 +2452,6 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 \openout2 = chapters/acknowledgements.aux
  (./chapters/acknowledgements.tex
 Chapter 12.
-)
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 14.5pt, for example:
@@ -2465,7 +2464,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 
 
 
-]
+])
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2511,7 +2510,7 @@ Here is how much of LuaTeX's memory you used:
  183 fonts using 20253599 bytes
  95i,12n,115p,1033b,517s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono12-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman9-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (99 pages, 10942610 bytes).
+Output written on sports.pdf (99 pages, 10942959 bytes).
 
 PDF statistics: 925 PDF objects out of 1000 (max. 8388607)
  759 compressed objects within 8 object streams
