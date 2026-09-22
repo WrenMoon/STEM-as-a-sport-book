@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  22 SEP 2026 11:56
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  22 SEP 2026 13:00
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1343,7 +1343,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-<cover.png, id=284, 432.72223pt x 648.1856pt>
+<cover.png, id=288, 432.72223pt x 648.1856pt>
 File: cover.png Graphic file (type png)
 <use cover.png>
 Package luatex.def Info: cover.png  used on input line 50.
@@ -1434,7 +1434,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 
 
 ]
-<./pics/governor.jpeg, id=387, 527.3301pt x 768.471pt>
+<./pics/governor.jpeg, id=392, 527.3301pt x 768.471pt>
 File: ./pics/governor.jpeg Graphic file (type jpg)
 <use ./pics/governor.jpeg>
 Package luatex.def Info: ./pics/governor.jpeg  used on input line 65.
@@ -1503,7 +1503,7 @@ Overfull \hbox (23.6618pt too wide) in paragraph at lines 1--1
 |\TU/TeXGyrePagellaX(0)/b/n/20.74 In-tro-duc-tion: The Ques-tion That Started
  []
 
-<./pics/ch1_match.png, id=408, 2006.49625pt x 1129.21875pt>
+<./pics/ch1_match.png, id=413, 2006.49625pt x 1129.21875pt>
 File: ./pics/ch1_match.png Graphic file (type png)
 <use ./pics/ch1_match.png>
 Package luatex.def Info: ./pics/ch1_match.png  used on input line 20.
@@ -1531,7 +1531,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 
 warning  (pdf backend): ignoring duplicate destination with the name 'page.2'
 [2]
-<./pics/ch1_question.png, id=418, 846.16125pt x 879.285pt>
+<./pics/ch1_question.png, id=423, 846.16125pt x 879.285pt>
 File: ./pics/ch1_question.png Graphic file (type png)
 <use ./pics/ch1_question.png>
 Package luatex.def Info: ./pics/ch1_question.png  used on input line 109.
@@ -1720,7 +1720,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [17]
-<./pics/ch3_gamepad1.jpg, id=510, 88.6512pt x 60.225pt>
+<./pics/ch3_gamepad1.jpg, id=515, 88.6512pt x 60.225pt>
 File: ./pics/ch3_gamepad1.jpg Graphic file (type jpg)
 <use ./pics/ch3_gamepad1.jpg>
 Package luatex.def Info: ./pics/ch3_gamepad1.jpg  used on input line 195.
@@ -1737,7 +1737,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [18<./pics/ch3_gamepad1.jpg>]
-<./pics/ch3_flag.jpg, id=516, 1284.8pt x 722.7pt>
+<./pics/ch3_flag.jpg, id=521, 1284.8pt x 722.7pt>
 File: ./pics/ch3_flag.jpg Graphic file (type jpg)
 <use ./pics/ch3_flag.jpg>
 Package luatex.def Info: ./pics/ch3_flag.jpg  used on input line 248.
@@ -1800,7 +1800,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [23]
-<./pics/ch3_card.png, id=544, 2006.49625pt x 1389.19pt>
+<./pics/ch3_card.png, id=549, 2006.49625pt x 1389.19pt>
 File: ./pics/ch3_card.png Graphic file (type png)
 <use ./pics/ch3_card.png>
 Package luatex.def Info: ./pics/ch3_card.png  used on input line 392.
@@ -2011,10 +2011,6 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [43]
-Overfull \hbox (1.13266pt too wide) in paragraph at lines 92--98
-[]\TU/TeXGyrePagellaX(0)/m/n/12 Robotics com-pe-ti-tions fol-low a re-mark-ably sim-i-lar pat-tern. Team
- []
-
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2023,8 +2019,9 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [44]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
+Overfull \hbox (1.13266pt too wide) in paragraph at lines 116--122
+[]\TU/TeXGyrePagellaX(0)/m/n/12 Robotics com-pe-ti-tions fol-low a re-mark-ably sim-i-lar pat-tern. Team
+ []
 
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
@@ -2127,7 +2124,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 
 
 ]
-Overfull \hbox (7.2743pt too wide) in paragraph at lines 48--54
+Overfull \hbox (7.2743pt too wide) in paragraph at lines 49--55
 \TU/TeXGyrePagellaX(0)/m/n/12 Break-ing com-bines phys-i-cal move-ment, tech-nique, cre-ativ-ity, rhythm,
  []
 
@@ -2139,7 +2136,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [53]
-Overfull \hbox (11.0605pt too wide) in paragraph at lines 65--70
+Overfull \hbox (11.0605pt too wide) in paragraph at lines 66--71
 []\TU/TeXGyrePagellaX(0)/m/n/12 Break-ing’s Olympic jour-ney also re-minds us that be-ing an Olympic
  []
 
@@ -2150,7 +2147,15 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-[54])
+[54]
+Overfull \hbox (4.38055pt too wide) in paragraph at lines 112--117
+[]\TU/TeXGyrePagellaX(0)/m/n/12 This high-lights an im-por-tant role of hu-man judge-ment in robotics.
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2159,6 +2164,22 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [55]
+
+Package fancyhdr Warning: \headheight is too small (6.0pt): 
+(fancyhdr)                Make it at least 24.64995pt, for example:
+(fancyhdr)                \setlength{\headheight}{24.64995pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
+
+[56])
+
+Package fancyhdr Warning: \headheight is too small (6.0pt): 
+(fancyhdr)                Make it at least 24.64995pt, for example:
+(fancyhdr)                \setlength{\headheight}{24.64995pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
+
+[57]
 \openout2 = chapters/chapter9_india.aux
  (./chapters/chapter9_india.tex
 Chapter 9.
@@ -2169,31 +2190,12 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-8.5pt}.
 
-[56
+[58
 
 
 
 
 ]
-
-Package fancyhdr Warning: \headheight is too small (6.0pt): 
-(fancyhdr)                Make it at least 24.64995pt, for example:
-(fancyhdr)                \setlength{\headheight}{24.64995pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
-
-[57]
-
-Package fancyhdr Warning: \headheight is too small (6.0pt): 
-(fancyhdr)                Make it at least 24.64995pt, for example:
-(fancyhdr)                \setlength{\headheight}{24.64995pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
-
-[58]
-Underfull \vbox (badness 1533) has occurred while \output is active []
-
-
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2210,6 +2212,9 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [60]
+Underfull \vbox (badness 1533) has occurred while \output is active []
+
+
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2217,10 +2222,26 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-[61
+[61]
+
+Package fancyhdr Warning: \headheight is too small (6.0pt): 
+(fancyhdr)                Make it at least 24.64995pt, for example:
+(fancyhdr)                \setlength{\headheight}{24.64995pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
+
+[62]
+
+Package fancyhdr Warning: \headheight is too small (6.0pt): 
+(fancyhdr)                Make it at least 24.64995pt, for example:
+(fancyhdr)                \setlength{\headheight}{24.64995pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
+
+[63
 
 ]
-<./pics/ch9_team.jpeg, id=723, 963.6pt x 542.025pt>
+<./pics/ch9_team.jpeg, id=737, 963.6pt x 542.025pt>
 File: ./pics/ch9_team.jpeg Graphic file (type jpg)
 <use ./pics/ch9_team.jpeg>
 Package luatex.def Info: ./pics/ch9_team.jpeg  used on input line 214.
@@ -2237,7 +2258,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-[62<./pics/ch9_team.jpeg>]
+[64<./pics/ch9_team.jpeg>]
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2245,7 +2266,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-[63])
+[65])
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2253,7 +2274,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-[64]
+[66]
 \openout2 = chapters/chapter10_recog.aux
  (./chapters/chapter10_recog.tex
 Chapter 10.
@@ -2269,7 +2290,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-8.5pt}.
 
-[65
+[67
 
 
 
@@ -2282,7 +2303,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-[66]
+[68]
 Overfull \hbox (5.61441pt too wide) in paragraph at lines 66--69
 \TU/TeXGyrePagellaX(0)/m/n/12 I ex-pe-ri-enced this dif-fer-ence af-ter tak-ing part in in-ter-na-tional robotics
  []
@@ -2292,22 +2313,6 @@ Overfull \hbox (2.95049pt too wide) in paragraph at lines 70--72
 []\TU/TeXGyrePagellaX(0)/m/n/12 Yet I also be-gan to no-tice how dif-fer-ently achieve-ments in robotics
  []
 
-
-Package fancyhdr Warning: \headheight is too small (6.0pt): 
-(fancyhdr)                Make it at least 24.64995pt, for example:
-(fancyhdr)                \setlength{\headheight}{24.64995pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
-
-[67]
-
-Package fancyhdr Warning: \headheight is too small (6.0pt): 
-(fancyhdr)                Make it at least 24.64995pt, for example:
-(fancyhdr)                \setlength{\headheight}{24.64995pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
-
-[68]
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2347,7 +2352,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-[73])
+[73]
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2356,6 +2361,22 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [74]
+
+Package fancyhdr Warning: \headheight is too small (6.0pt): 
+(fancyhdr)                Make it at least 24.64995pt, for example:
+(fancyhdr)                \setlength{\headheight}{24.64995pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
+
+[75])
+
+Package fancyhdr Warning: \headheight is too small (6.0pt): 
+(fancyhdr)                Make it at least 24.64995pt, for example:
+(fancyhdr)                \setlength{\headheight}{24.64995pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
+
+[76]
 \openout2 = chapters/chapter11_bring.aux
  (./chapters/chapter11_bring.tex
 Chapter 11.
@@ -2366,28 +2387,12 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-8.5pt}.
 
-[75
+[77
 
 
 
 
 ]
-
-Package fancyhdr Warning: \headheight is too small (6.0pt): 
-(fancyhdr)                Make it at least 24.64995pt, for example:
-(fancyhdr)                \setlength{\headheight}{24.64995pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
-
-[76]
-
-Package fancyhdr Warning: \headheight is too small (6.0pt): 
-(fancyhdr)                Make it at least 24.64995pt, for example:
-(fancyhdr)                \setlength{\headheight}{24.64995pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
-
-[77]
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2419,7 +2424,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-[81])
+[81]
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2428,6 +2433,22 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [82]
+
+Package fancyhdr Warning: \headheight is too small (6.0pt): 
+(fancyhdr)                Make it at least 24.64995pt, for example:
+(fancyhdr)                \setlength{\headheight}{24.64995pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
+
+[83])
+
+Package fancyhdr Warning: \headheight is too small (6.0pt): 
+(fancyhdr)                Make it at least 24.64995pt, for example:
+(fancyhdr)                \setlength{\headheight}{24.64995pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
+
+[84]
 \openout2 = chapters/acknowledgements.aux
  (./chapters/acknowledgements.tex
 Chapter 12.
@@ -2439,7 +2460,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-8.5pt}.
 
-[83
+[85
 
 
 
@@ -2452,7 +2473,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-[84] (./sports.bbl)
+[86] (./sports.bbl)
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 14.5pt, for example:
@@ -2460,7 +2481,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-8.5pt}.
 
-[85
+[87
 
 
 
@@ -2477,23 +2498,23 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: D3DD4EF2729215C8DED44BFD3C9F63ED;11726.
+(rerunfilecheck)             Checksum: 481381CE74C2A09E1FD6AEADC5F04F66;11981.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46916 strings out of 476553
+ 46921 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1677 words of node memory still in use:
    31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 92 attribute, 99 glue_spec, 92 attribute_list, 3 write, 24 pdf_literal, 9 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:2,2:900,3:432,4:128,5:532,6:81,7:4687,8:72,9:509,10:23,11:406
- 67231 multiletter control sequences out of 65536+600000
+   avail lists: 1:2,2:900,3:432,4:125,5:532,6:81,7:4687,8:72,9:509,10:23,11:406
+ 67232 multiletter control sequences out of 65536+600000
  183 fonts using 20253599 bytes
  95i,12n,115p,1033b,517s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono12-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman9-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (97 pages, 10937571 bytes).
+Output written on sports.pdf (99 pages, 10942610 bytes).
 
-PDF statistics: 911 PDF objects out of 1000 (max. 8388607)
- 747 compressed objects within 8 object streams
- 205 named destinations out of 1000 (max. 131072)
- 736 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 925 PDF objects out of 1000 (max. 8388607)
+ 759 compressed objects within 8 object streams
+ 209 named destinations out of 1000 (max. 131072)
+ 744 words of extra memory for PDF output out of 10000 (max. 100000000)
 
