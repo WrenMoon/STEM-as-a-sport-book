@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  22 SEP 2026 16:29
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  22 SEP 2026 17:32
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1343,14 +1343,14 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-<cover.png, id=288, 432.72223pt x 648.1856pt>
-File: cover.png Graphic file (type png)
-<use cover.png>
-Package luatex.def Info: cover.png  used on input line 50.
-(luatex.def)             Requested size: 398.34038pt x 597.55452pt.
+<./pics/front_cover.png, id=288, 397.35263pt x 596.42604pt>
+File: ./pics/front_cover.png Graphic file (type png)
+<use ./pics/front_cover.png>
+Package luatex.def Info: ./pics/front_cover.png  used on input line 50.
+(luatex.def)             Requested size: 398.346pt x 597.55305pt.
 [1
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}<./cover.png>] [2
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}<./pics/front_cover.png>] [2
 
 
 ]
@@ -1534,10 +1534,10 @@ warning  (pdf backend): ignoring duplicate destination with the name 'page.2'
 <./pics/ch1_question.png, id=423, 846.16125pt x 879.285pt>
 File: ./pics/ch1_question.png Graphic file (type png)
 <use ./pics/ch1_question.png>
-Package luatex.def Info: ./pics/ch1_question.png  used on input line 109.
+Package luatex.def Info: ./pics/ch1_question.png  used on input line 101.
 (luatex.def)             Requested size: 170.09248pt x 176.7394pt.
 
-Overfull \hbox (3.47462pt too wide) in paragraph at lines 109--112
+Overfull \hbox (3.47462pt too wide) in paragraph at lines 101--104
  [][] 
  []
 
@@ -1550,8 +1550,8 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 
 
 warning  (pdf backend): ignoring duplicate destination with the name 'page.3'
-[3]
-Underfull \hbox (badness 1038) in paragraph at lines 125--129
+[3<./pics/ch1_question.png>]
+Underfull \hbox (badness 1038) in paragraph at lines 115--119
 \TU/TeXGyrePagellaX(0)/m/n/12 sub-jects like math-e-mat-ics, sci-
  []
 
@@ -1568,7 +1568,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 
 
 warning  (pdf backend): ignoring duplicate destination with the name 'page.4'
-[4<./pics/ch1_question.png>])
+[4])
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2484,7 +2484,16 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 
 
 
-] (./sports.aux (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_india.aux) (./chapters/chapter10_recog.aux) (./chapters/chapter11_bring.aux) (./chapters/acknowledgements.aux))
+]
+<./pics/back_cover.png, id=867, 396.29373pt x 596.42604pt>
+File: ./pics/back_cover.png Graphic file (type png)
+<use ./pics/back_cover.png>
+Package luatex.def Info: ./pics/back_cover.png  used on input line 168.
+(luatex.def)             Requested size: 398.34872pt x 597.55305pt.
+ [88
+
+
+<./pics/back_cover.png>] (./sports.aux (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_india.aux) (./chapters/chapter10_recog.aux) (./chapters/chapter11_bring.aux) (./chapters/acknowledgements.aux))
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
@@ -2501,19 +2510,19 @@ Package rerunfilecheck Info: File `sports.out' has not changed.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46921 strings out of 476553
+ 46934 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1677 words of node memory still in use:
    31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 92 attribute, 99 glue_spec, 92 attribute_list, 3 write, 24 pdf_literal, 9 pdf_action, 24 pdf_colorstack nodes
    avail lists: 1:2,2:900,3:432,4:125,5:532,6:81,7:4687,8:72,9:509,10:23,11:406
- 67232 multiletter control sequences out of 65536+600000
+ 67240 multiletter control sequences out of 65536+600000
  183 fonts using 20253599 bytes
  95i,12n,115p,1033b,517s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono12-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman9-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (99 pages, 10942959 bytes).
+Output written on sports.pdf (100 pages, 9868849 bytes).
 
-PDF statistics: 925 PDF objects out of 1000 (max. 8388607)
- 759 compressed objects within 8 object streams
- 209 named destinations out of 1000 (max. 131072)
+PDF statistics: 930 PDF objects out of 1000 (max. 8388607)
+ 762 compressed objects within 8 object streams
+ 210 named destinations out of 1000 (max. 131072)
  744 words of extra memory for PDF output out of 10000 (max. 100000000)
 
