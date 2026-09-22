@@ -120,16 +120,14 @@ Grade 11\\[0.3em]
 
 \clearpage
 \pagestyle{plain}
-
 \chapter*{Preface}
 \addcontentsline{toc}{chapter}{Preface}
-
 \input{chapters/preface}
 
 \clearpage
-
 \chapter*{Foreword}
-\addcontentsline{toc}{chapter}{Foreword}
+%\addcontentsline{toc}{chapter}{Foreword}
+\addtocontents{toc}{\protect\contentsline{chapter}{\protect\textcolor{blue}{Foreword}}{8}{}}
 \input{chapters/foreword}
 
 

@@ -519,6 +519,8 @@ INPUT /usr/share/texlive/texmf-dist/fonts/vf/public/newtx/ntxexa.vf
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/newtx/txexas.tfm
 OUTPUT sports.toc
 INPUT ./chapters/preface.tex
+INPUT ./pics/governor.jpeg
+INPUT ./pics/governor.jpeg
 INPUT ./chapters/foreword.tex
 INPUT /usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ppl.cfg
 INPUT /home/aparna/.texlive2023/texmf-var/luatex-cache/generic/fonts/otl/lmroman9-regular.luc

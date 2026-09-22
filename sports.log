@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  21 SEP 2026 17:40
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  22 SEP 2026 11:56
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1343,7 +1343,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
-<cover.png, id=288, 432.72223pt x 648.1856pt>
+<cover.png, id=284, 432.72223pt x 648.1856pt>
 File: cover.png Graphic file (type png)
 <use cover.png>
 Package luatex.def Info: cover.png  used on input line 50.
@@ -1433,7 +1433,20 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 [6
 
 
-])
+]
+<./pics/governor.jpeg, id=387, 527.3301pt x 768.471pt>
+File: ./pics/governor.jpeg Graphic file (type jpg)
+<use ./pics/governor.jpeg>
+Package luatex.def Info: ./pics/governor.jpeg  used on input line 65.
+(luatex.def)             Requested size: 347.12364pt x 505.8674pt.
+
+
+LaTeX Warning: Float too large for page by 11.09885pt on input line 66.
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+)
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
 (fancyhdr)                Make it at least 14.5pt, for example:
@@ -1441,7 +1454,15 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-8.5pt}.
 
-[7] (./chapters/foreword.tex
+[7]
+
+Package fancyhdr Warning: \headheight is too small (6.0pt): 
+(fancyhdr)                Make it at least 14.5pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.5pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-8.5pt}.
+
+[8<./pics/governor.jpeg>] (./chapters/foreword.tex
 LaTeX Font Info:    Trying to load font information for TU+qpl on input line 21.
 LaTeX Font Info:    No file TUqpl.fd. on input line 21.
 
@@ -1468,8 +1489,10 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-8.5pt}.
 
-[8
+[9
 
+
+] [10
 
 ]
 \openout2 = chapters/chapter1_intro.aux
@@ -1480,7 +1503,7 @@ Overfull \hbox (23.6618pt too wide) in paragraph at lines 1--1
 |\TU/TeXGyrePagellaX(0)/b/n/20.74 In-tro-duc-tion: The Ques-tion That Started
  []
 
-<./pics/ch1_match.png, id=401, 2006.49625pt x 1129.21875pt>
+<./pics/ch1_match.png, id=408, 2006.49625pt x 1129.21875pt>
 File: ./pics/ch1_match.png Graphic file (type png)
 <use ./pics/ch1_match.png>
 Package luatex.def Info: ./pics/ch1_match.png  used on input line 20.
@@ -1497,7 +1520,6 @@ warning  (pdf backend): ignoring duplicate destination with the name 'page.1'
 [1
 
 
-
 <./pics/ch1_match.png>]
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
@@ -1509,7 +1531,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 
 warning  (pdf backend): ignoring duplicate destination with the name 'page.2'
 [2]
-<./pics/ch1_question.png, id=412, 846.16125pt x 879.285pt>
+<./pics/ch1_question.png, id=418, 846.16125pt x 879.285pt>
 File: ./pics/ch1_question.png Graphic file (type png)
 <use ./pics/ch1_question.png>
 Package luatex.def Info: ./pics/ch1_question.png  used on input line 109.
@@ -1608,6 +1630,8 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
+
+warning  (pdf backend): ignoring duplicate destination with the name 'page.9'
 [9]
 Underfull \vbox (badness 1533) has occurred while \output is active []
 
@@ -1619,6 +1643,8 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
+
+warning  (pdf backend): ignoring duplicate destination with the name 'page.10'
 [10])
 
 Package fancyhdr Warning: \headheight is too small (6.0pt): 
@@ -1694,7 +1720,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [17]
-<./pics/ch3_gamepad1.jpg, id=506, 88.6512pt x 60.225pt>
+<./pics/ch3_gamepad1.jpg, id=510, 88.6512pt x 60.225pt>
 File: ./pics/ch3_gamepad1.jpg Graphic file (type jpg)
 <use ./pics/ch3_gamepad1.jpg>
 Package luatex.def Info: ./pics/ch3_gamepad1.jpg  used on input line 195.
@@ -1711,7 +1737,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [18<./pics/ch3_gamepad1.jpg>]
-<./pics/ch3_flag.jpg, id=512, 1284.8pt x 722.7pt>
+<./pics/ch3_flag.jpg, id=516, 1284.8pt x 722.7pt>
 File: ./pics/ch3_flag.jpg Graphic file (type jpg)
 <use ./pics/ch3_flag.jpg>
 Package luatex.def Info: ./pics/ch3_flag.jpg  used on input line 248.
@@ -1774,7 +1800,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-18.64995pt}.
 
 [23]
-<./pics/ch3_card.png, id=540, 2006.49625pt x 1389.19pt>
+<./pics/ch3_card.png, id=544, 2006.49625pt x 1389.19pt>
 File: ./pics/ch3_card.png Graphic file (type png)
 <use ./pics/ch3_card.png>
 Package luatex.def Info: ./pics/ch3_card.png  used on input line 392.
@@ -2194,7 +2220,7 @@ Package fancyhdr Warning: \headheight is too small (6.0pt):
 [61
 
 ]
-<./pics/ch9_team.jpeg, id=719, 963.6pt x 542.025pt>
+<./pics/ch9_team.jpeg, id=723, 963.6pt x 542.025pt>
 File: ./pics/ch9_team.jpeg Graphic file (type jpg)
 <use ./pics/ch9_team.jpeg>
 Package luatex.def Info: ./pics/ch9_team.jpeg  used on input line 214.
@@ -2451,23 +2477,23 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: B63433991A377AC0DC14277D6A3E1302;11811.
+(rerunfilecheck)             Checksum: D3DD4EF2729215C8DED44BFD3C9F63ED;11726.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46904 strings out of 476553
+ 46916 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1677 words of node memory still in use:
    31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 92 attribute, 99 glue_spec, 92 attribute_list, 3 write, 24 pdf_literal, 9 pdf_action, 24 pdf_colorstack nodes
    avail lists: 1:2,2:900,3:432,4:128,5:532,6:81,7:4687,8:72,9:509,10:23,11:406
- 67223 multiletter control sequences out of 65536+600000
+ 67231 multiletter control sequences out of 65536+600000
  183 fonts using 20253599 bytes
  95i,12n,115p,1033b,517s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono12-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman9-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (95 pages, 9649047 bytes).
+Output written on sports.pdf (97 pages, 10937571 bytes).
 
-PDF statistics: 907 PDF objects out of 1000 (max. 8388607)
- 746 compressed objects within 8 object streams
- 204 named destinations out of 1000 (max. 131072)
- 744 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 911 PDF objects out of 1000 (max. 8388607)
+ 747 compressed objects within 8 object streams
+ 205 named destinations out of 1000 (max. 131072)
+ 736 words of extra memory for PDF output out of 10000 (max. 100000000)
 
