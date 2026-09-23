@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  23 SEP 2026 11:05
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  23 SEP 2026 17:51
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1437,11 +1437,11 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 <./pics/governor.jpeg, id=392, 527.3301pt x 768.471pt>
 File: ./pics/governor.jpeg Graphic file (type jpg)
 <use ./pics/governor.jpeg>
-Package luatex.def Info: ./pics/governor.jpeg  used on input line 65.
+Package luatex.def Info: ./pics/governor.jpeg  used on input line 64.
 (luatex.def)             Requested size: 347.12364pt x 505.8674pt.
 
 
-LaTeX Warning: Float too large for page by 10.7894pt on input line 66.
+LaTeX Warning: Float too large for page by 10.7894pt on input line 65.
 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
@@ -1534,11 +1534,11 @@ warning  (pdf backend): ignoring duplicate destination with the name 'page.2'
 <./pics/ch1_question.png, id=423, 846.16125pt x 879.285pt>
 File: ./pics/ch1_question.png Graphic file (type png)
 <use ./pics/ch1_question.png>
-Package luatex.def Info: ./pics/ch1_question.png  used on input line 101.
-(luatex.def)             Requested size: 170.09248pt x 176.7394pt.
+Package luatex.def Info: ./pics/ch1_question.png  used on input line 96.
+(luatex.def)             Requested size: 166.61786pt x 173.13028pt.
 
-Overfull \hbox (3.47462pt too wide) in paragraph at lines 101--104
- [][] 
+Underfull \hbox (badness 10000) in paragraph at lines 101--105
+
  []
 
 
@@ -1551,12 +1551,7 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 
 warning  (pdf backend): ignoring duplicate destination with the name 'page.3'
 [3<./pics/ch1_question.png>]
-Underfull \hbox (badness 1038) in paragraph at lines 115--119
-\TU/TeXGyrePagellaX(0)/m/n/12 sub-jects like math-e-mat-ics, sci-
- []
-
-
-Underfull \vbox (badness 1629) has occurred while \output is active []
+Underfull \vbox (badness 1024) has occurred while \output is active []
 
 
 
@@ -1838,9 +1833,6 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
 [26]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 
 Package fancyhdr Warning: \headheight is too small (0.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -1849,9 +1841,6 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
 [27]
-Underfull \vbox (badness 1430) has occurred while \output is active []
-
-
 
 Package fancyhdr Warning: \headheight is too small (0.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -1859,7 +1848,9 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
-[28]
+[28
+
+]
 Underfull \vbox (badness 2818) has occurred while \output is active []
 
 
@@ -2019,7 +2010,7 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
 [44]
-Overfull \hbox (1.13266pt too wide) in paragraph at lines 112--118
+Overfull \hbox (1.13266pt too wide) in paragraph at lines 113--119
 []\TU/TeXGyrePagellaX(0)/m/n/12 Robotics com-pe-ti-tions fol-low a re-mark-ably sim-i-lar pat-tern. Team
  []
 
@@ -2148,13 +2139,9 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
 [54]
-Overfull \hbox (4.38055pt too wide) in paragraph at lines 112--117
+Overfull \hbox (4.38055pt too wide) in paragraph at lines 114--119
 []\TU/TeXGyrePagellaX(0)/m/n/12 This high-lights an im-por-tant role of hu-man judge-ment in robotics.
  []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
 
 
 Package fancyhdr Warning: \headheight is too small (0.0pt): 
@@ -2171,7 +2158,9 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
-[56])
+[56
+
+])
 
 Package fancyhdr Warning: \headheight is too small (0.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2244,10 +2233,10 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 <./pics/ch9_team.jpeg, id=737, 963.6pt x 542.025pt>
 File: ./pics/ch9_team.jpeg Graphic file (type jpg)
 <use ./pics/ch9_team.jpeg>
-Package luatex.def Info: ./pics/ch9_team.jpeg  used on input line 214.
+Package luatex.def Info: ./pics/ch9_team.jpeg  used on input line 197.
 (luatex.def)             Requested size: 170.09248pt x 95.67458pt.
 
-Overfull \hbox (3.47462pt too wide) in paragraph at lines 214--217
+Overfull \hbox (3.47462pt too wide) in paragraph at lines 197--200
  [][] 
  []
 
@@ -2344,7 +2333,9 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
-[72]
+[72
+
+]
 
 Package fancyhdr Warning: \headheight is too small (0.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2510,16 +2501,16 @@ Package rerunfilecheck Info: File `sports.out' has not changed.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46934 strings out of 476553
+ 46936 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1677 words of node memory still in use:
    31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 92 attribute, 99 glue_spec, 92 attribute_list, 3 write, 24 pdf_literal, 9 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:2,2:900,3:432,4:125,5:532,6:81,7:4687,8:72,9:509,10:23,11:406
- 67240 multiletter control sequences out of 65536+600000
- 183 fonts using 20253599 bytes
+   avail lists: 1:3,2:899,3:432,4:123,5:532,6:80,7:4687,8:72,9:509,10:23,11:407
+ 67242 multiletter control sequences out of 65536+600000
+ 184 fonts using 20486471 bytes
  95i,12n,115p,1033b,517s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono12-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman9-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf>
-Output written on sports.pdf (100 pages, 9868364 bytes).
+Output written on sports.pdf (100 pages, 9868611 bytes).
 
 PDF statistics: 930 PDF objects out of 1000 (max. 8388607)
  762 compressed objects within 8 object streams

@@ -44,11 +44,11 @@
 \contentsline {chapter}{\numberline {10}Recognition: An Opportunity or a Challenge?}{67}{chapter.10}%
 \contentsline {section}{\numberline {10.1}What Could Recognition Change?}{68}{section.10.1}%
 \contentsline {section}{\numberline {10.2}Recognition Is Not the Same as Reward}{69}{section.10.2}%
-\contentsline {section}{\numberline {10.3}But Which Robotics?}{70}{section.10.3}%
+\contentsline {section}{\numberline {10.3}But Which Robotics?}{69}{section.10.3}%
 \contentsline {section}{\numberline {10.4}Who Makes the Rules?}{71}{section.10.4}%
 \contentsline {section}{\numberline {10.5}Who Will Judge the Competition?}{72}{section.10.5}%
-\contentsline {section}{\numberline {10.6}The Cost of Recognition}{73}{section.10.6}%
-\contentsline {section}{\numberline {10.7}What Can Snooker Teach Us?}{74}{section.10.7}%
+\contentsline {section}{\numberline {10.6}The Cost of Recognition}{72}{section.10.6}%
+\contentsline {section}{\numberline {10.7}What Can Snooker Teach Us?}{73}{section.10.7}%
 \contentsline {section}{\numberline {10.8}An Opportunity Worth Exploring}{74}{section.10.8}%
 \contentsline {section}{\numberline {10.9}Looking Ahead}{75}{section.10.9}%
 \contentsline {chapter}{\numberline {11}How Long Will It Remain as a Question?}{77}{chapter.11}%
