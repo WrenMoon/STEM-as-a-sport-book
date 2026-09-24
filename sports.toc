@@ -1,6 +1,6 @@
 \contentsline {chapter}{Preface}{6}{chapter*.1}%
 \contentsline {chapter}{\textcolor {blue}{Foreword}}{8}{}
-\contentsline {chapter}{\numberline {1}Introduction: The Question That Started It All}{1}{chapter.1}%
+\contentsline {chapter}{\numberline {1}The Question That Started It All}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Can a Robotics Competition Be Considered a Sport?}{2}{section.1.1}%
 \contentsline {chapter}{\numberline {2}What Is a Sport?}{6}{chapter.2}%
 \contentsline {section}{\numberline {2.1}How Has Sport Been Defined?}{7}{section.2.1}%
@@ -27,7 +27,7 @@
 \contentsline {section}{\numberline {6.1}Teamwork}{43}{section.6.1}%
 \contentsline {section}{\numberline {6.2}More Than Just Teamwork}{45}{section.6.2}%
 \contentsline {section}{\numberline {6.3}Winning, Losing, and Learning}{46}{section.6.3}%
-\contentsline {chapter}{\numberline {7}Esports: Competition Beyond the Physical Field}{48}{chapter.7}%
+\contentsline {chapter}{\numberline {7}Esports: A Different Playing Field}{48}{chapter.7}%
 \contentsline {section}{\numberline {7.1}A Closer Look at Esports}{49}{section.7.1}%
 \contentsline {chapter}{\numberline {8}Who Decides Who Wins?}{52}{chapter.8}%
 \contentsline {section}{\numberline {8.1}When Judges Decide}{52}{section.8.1}%
@@ -38,25 +38,24 @@
 \contentsline {section}{\numberline {9.1}A Competition Without Borders}{58}{section.9.1}%
 \contentsline {section}{\numberline {9.2}Countries Are Taking Notice}{59}{section.9.2}%
 \contentsline {section}{\numberline {9.3}Team India Enters the Arena}{60}{section.9.3}%
-\contentsline {section}{\numberline {9.4}Team India 2026}{63}{section.9.4}%
-\contentsline {section}{\numberline {9.5}Five Members, One Team}{64}{section.9.5}%
+\contentsline {section}{\numberline {9.4}Team India 2026}{62}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Five Members, One Team}{63}{section.9.5}%
 \contentsline {section}{\numberline {9.6}More Than a Competition}{65}{section.9.6}%
-\contentsline {chapter}{\numberline {10}Recognition: An Opportunity or a Challenge?}{67}{chapter.10}%
-\contentsline {section}{\numberline {10.1}What Could Recognition Change?}{68}{section.10.1}%
-\contentsline {section}{\numberline {10.2}Recognition Is Not the Same as Reward}{69}{section.10.2}%
-\contentsline {section}{\numberline {10.3}But Which Robotics?}{69}{section.10.3}%
-\contentsline {section}{\numberline {10.4}Who Makes the Rules?}{71}{section.10.4}%
-\contentsline {section}{\numberline {10.5}Who Will Judge the Competition?}{72}{section.10.5}%
-\contentsline {section}{\numberline {10.6}The Cost of Recognition}{72}{section.10.6}%
-\contentsline {section}{\numberline {10.7}What Can Snooker Teach Us?}{73}{section.10.7}%
-\contentsline {section}{\numberline {10.8}An Opportunity Worth Exploring}{74}{section.10.8}%
-\contentsline {section}{\numberline {10.9}Looking Ahead}{75}{section.10.9}%
-\contentsline {chapter}{\numberline {11}How Long Will It Remain as a Question?}{77}{chapter.11}%
-\contentsline {section}{\numberline {11.1}Putting the Arguments Together}{77}{section.11.1}%
-\contentsline {section}{\numberline {11.2}Sportsmanship: More Than Winning}{78}{section.11.2}%
-\contentsline {section}{\numberline {11.3}The Psychology of Competition}{79}{section.11.3}%
-\contentsline {section}{\numberline {11.4}Mental Well-being in Competitive Environments}{80}{section.11.4}%
-\contentsline {section}{\numberline {11.5}Is It a Sport to Watch?}{81}{section.11.5}%
-\contentsline {section}{\numberline {11.6}What is Unique About Robotics?}{81}{section.11.6}%
-\contentsline {section}{\numberline {11.7}Looking Ahead}{83}{section.11.7}%
-\contentsline {chapter}{\numberline {12}Acknowledgements}{85}{chapter.12}%
+\contentsline {chapter}{\numberline {10}Recognition, is it an Opportunity or a Challenge?}{66}{chapter.10}%
+\contentsline {section}{\numberline {10.1}What Could Recognition Change?}{67}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Recognition Is Not the Same as Reward}{68}{section.10.2}%
+\contentsline {section}{\numberline {10.3}But Which Robotics?}{68}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Who Makes the Rules?}{70}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Who Will Judge the Competition?}{71}{section.10.5}%
+\contentsline {section}{\numberline {10.6}The Cost of Recognition}{71}{section.10.6}%
+\contentsline {section}{\numberline {10.7}What Can Snooker Teach Us?}{72}{section.10.7}%
+\contentsline {section}{\numberline {10.8}An Opportunity Worth Exploring}{73}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Looking Ahead}{74}{section.10.9}%
+\contentsline {chapter}{\numberline {11}How Long Will It Remain as a Question?}{76}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Putting the Arguments Together}{76}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Sportsmanship: More Than Winning}{77}{section.11.2}%
+\contentsline {section}{\numberline {11.3}The Psychology of Competition}{78}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Mental Well-being in Competitive Environments}{79}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Is It a Sport to Watch?}{80}{section.11.5}%
+\contentsline {section}{\numberline {11.6}What is Unique About Robotics?}{80}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Looking Ahead}{82}{section.11.7}%
