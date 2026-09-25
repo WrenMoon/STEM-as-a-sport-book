@@ -520,6 +520,7 @@ INPUT ./chapters/preface.tex
 INPUT ./pics/governor.jpeg
 INPUT ./pics/governor.jpeg
 INPUT /usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ppl.cfg
+INPUT /home/aparna/.texlive2023/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-regular.luc
 OUTPUT chapters/chapter1_intro.aux
 INPUT ./chapters/chapter1_intro.tex
 INPUT ./pics/ch1_match.png
@@ -558,8 +559,6 @@ OUTPUT chapters/acknowledgements.aux
 INPUT ./chapters/acknowledgements.tex
 INPUT ./sports.bbl
 INPUT /home/aparna/.texlive2023/texmf-var/luatex-cache/generic/fonts/otl/lmmono12-regular.luc
-INPUT ./pics/back_cover.png
-INPUT ./pics/back_cover.png
 INPUT ./sports.aux
 INPUT ./chapters/chapter1_intro.aux
 INPUT ./chapters/chapter2_sport.aux

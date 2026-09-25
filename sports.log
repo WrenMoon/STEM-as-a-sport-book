@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  25 SEP 2026 12:56
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)  (format=lualatex 2025.2.17)  25 SEP 2026 16:25
  restricted system commands enabled.
  file:line:error style messages enabled.
 **/home/aparna/pranav/book/sport/sports.tex
@@ -1461,7 +1461,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `qpl' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-)
+
 
 Package fancyhdr Warning: \headheight is too small (0.0pt): 
 (fancyhdr)                Make it at least 14.5pt, for example:
@@ -1471,14 +1471,21 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 
 [9
 
-] [10
+])
 
+Package fancyhdr Warning: \headheight is too small (0.0pt): 
+(fancyhdr)                Make it at least 14.5pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.5pt}.
+(fancyhdr)                You might also make \topmargin smaller to compensate:
+(fancyhdr)                \addtolength{\topmargin}{-14.5pt}.
+
+[10
 
 ]
 \openout2 = chapters/chapter1_intro.aux
  (./chapters/chapter1_intro.tex
 Chapter 1.
-<./pics/ch1_match.png, id=399, 2006.49625pt x 1129.21875pt>
+<./pics/ch1_match.png, id=400, 2006.49625pt x 1129.21875pt>
 File: ./pics/ch1_match.png Graphic file (type png)
 <use ./pics/ch1_match.png>
 Package luatex.def Info: ./pics/ch1_match.png  used on input line 20.
@@ -1495,6 +1502,8 @@ warning  (pdf backend): ignoring duplicate destination with the name 'page.1'
 [1
 
 
+
+
 <./pics/ch1_match.png>]
 
 Package fancyhdr Warning: \headheight is too small (0.0pt): 
@@ -1506,7 +1515,7 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 
 warning  (pdf backend): ignoring duplicate destination with the name 'page.2'
 [2]
-<./pics/ch1_question.png, id=410, 846.16125pt x 879.285pt>
+<./pics/ch1_question.png, id=411, 846.16125pt x 879.285pt>
 File: ./pics/ch1_question.png Graphic file (type png)
 <use ./pics/ch1_question.png>
 Package luatex.def Info: ./pics/ch1_question.png  used on input line 96.
@@ -1693,7 +1702,7 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
 [17]
-<./pics/ch3_gamepad1.jpg, id=502, 88.6512pt x 60.225pt>
+<./pics/ch3_gamepad1.jpg, id=503, 88.6512pt x 60.225pt>
 File: ./pics/ch3_gamepad1.jpg Graphic file (type jpg)
 <use ./pics/ch3_gamepad1.jpg>
 Package luatex.def Info: ./pics/ch3_gamepad1.jpg  used on input line 197.
@@ -1710,7 +1719,7 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
 [18<./pics/ch3_gamepad1.jpg>]
-<./pics/ch3_flag.jpg, id=508, 307.8702pt x 134.4222pt>
+<./pics/ch3_flag.jpg, id=509, 307.8702pt x 134.4222pt>
 File: ./pics/ch3_flag.jpg Graphic file (type jpg)
 <use ./pics/ch3_flag.jpg>
 Package luatex.def Info: ./pics/ch3_flag.jpg  used on input line 250.
@@ -1762,7 +1771,7 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
 [22]
-<./pics/ch3_card.png, id=532, 2006.49625pt x 1389.19pt>
+<./pics/ch3_card.png, id=533, 2006.49625pt x 1389.19pt>
 File: ./pics/ch3_card.png Graphic file (type png)
 <use ./pics/ch3_card.png>
 Package luatex.def Info: ./pics/ch3_card.png  used on input line 394.
@@ -1988,7 +1997,7 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
 [44]
-Overfull \hbox (1.13266pt too wide) in paragraph at lines 113--119
+Overfull \hbox (1.13266pt too wide) in paragraph at lines 115--121
 []\TU/TeXGyrePagellaX(0)/m/n/12 Robotics com-pe-ti-tions fol-low a re-mark-ably sim-i-lar pat-tern. Team
  []
 
@@ -1999,7 +2008,9 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
-[45]
+[45
+
+]
 
 Package fancyhdr Warning: \headheight is too small (0.0pt): 
 (fancyhdr)                Make it at least 24.64995pt, for example:
@@ -2190,7 +2201,7 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-24.64995pt}.
 
 [62]
-<./pics/ch9_team.jpeg, id=720, 963.6pt x 542.025pt>
+<./pics/ch9_team.jpeg, id=721, 963.6pt x 542.025pt>
 File: ./pics/ch9_team.jpeg Graphic file (type jpg)
 <use ./pics/ch9_team.jpeg>
 Package luatex.def Info: ./pics/ch9_team.jpeg  used on input line 204.
@@ -2422,16 +2433,7 @@ Package fancyhdr Warning: \headheight is too small (0.0pt):
 
 
 
-]
-<./pics/back_cover.png, id=848, 397.78363pt x 597.27272pt>
-File: ./pics/back_cover.png Graphic file (type png)
-<use ./pics/back_cover.png>
-Package luatex.def Info: ./pics/back_cover.png  used on input line 153.
-(luatex.def)             Requested size: 398.33499pt x 597.52643pt.
- [86
-
-
-<./pics/back_cover.png>] (./sports.aux (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_india.aux) (./chapters/chapter10_recog.aux) (./chapters/chapter11_bring.aux) (./chapters/acknowledgements.aux))
+] (./sports.aux (./chapters/chapter1_intro.aux) (./chapters/chapter2_sport.aux) (./chapters/chapter3_robotics.aux) (./chapters/chapter4_human.aux) (./chapters/chapter5_training.aux) (./chapters/chapter6_skills.aux) (./chapters/chapter7_esports.aux) (./chapters/chapter8_rules.aux) (./chapters/chapter9_india.aux) (./chapters/chapter10_recog.aux) (./chapters/chapter11_bring.aux) (./chapters/acknowledgements.aux))
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2020/03/25>
@@ -2444,23 +2446,23 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `sports.out' has not changed.
-(rerunfilecheck)             Checksum: 235F5C8C546D0425373DFE58C48C1C50;11756.
+(rerunfilecheck)             Checksum: A20A51C8728CB49A9E0F6F0D33833AC3;11718.
 )
 
 Here is how much of LuaTeX's memory you used:
- 46914 strings out of 476553
+ 46907 strings out of 476553
  125236,1977958 words of node,token memory allocated
  1677 words of node memory still in use:
    31 hlist, 2 vlist, 14 rule, 1 local_par, 4 glue, 5 kern, 1 penalty, 1 margin_kern, 4 glyph, 92 attribute, 99 glue_spec, 92 attribute_list, 3 write, 24 pdf_literal, 9 pdf_action, 24 pdf_colorstack nodes
-   avail lists: 1:3,2:897,3:432,4:124,5:533,6:80,7:4675,8:72,9:510,10:18,11:407
- 67231 multiletter control sequences out of 65536+600000
- 184 fonts using 20486471 bytes
- 95i,12n,115p,1033b,517s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texmf/fonts/opentype/public/lm/lmmono12-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman12-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf>
-Output written on sports.pdf (96 pages, 9771490 bytes).
+   avail lists: 1:3,2:897,3:432,4:124,5:533,6:80,7:4938,8:72,9:510,10:18,11:407
+ 67228 multiletter control sequences out of 65536+600000
+ 185 fonts using 20618479 bytes
+ 95i,12n,115p,1033b,494s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texmf/fonts/opentype/public/lm/lmmono12-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman12-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-BoldItalic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Regular.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Italic.otf></usr/share/texlive/texmf-dist/fonts/opentype/public/newpx/TeXGyrePagellaX-Bold.otf>
+Output written on sports.pdf (95 pages, 9311535 bytes).
 
-PDF statistics: 911 PDF objects out of 1000 (max. 8388607)
- 748 compressed objects within 8 object streams
- 208 named destinations out of 1000 (max. 131072)
+PDF statistics: 913 PDF objects out of 1000 (max. 8388607)
+ 749 compressed objects within 8 object streams
+ 207 named destinations out of 1000 (max. 131072)
  736 words of extra memory for PDF output out of 10000 (max. 100000000)
 
